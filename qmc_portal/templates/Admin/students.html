@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% block title %}Student Management - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; flex-wrap: wrap; gap: 16px;">
+        <div>
+            <h1>Student Management</h1>
+            <p style="color: var(--text-secondary); margin-top: 8px;">View and manage student records</p>
+        </div>
+        <a href="{% url 'marks_entry' %}" class="btn btn-primary">📊 Enter Marks</a>
+    </div>
+
+
+    <!-- Students Table -->
+    <div class="card" style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr style="border-bottom: 2px solid var(--card-border);">
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Name</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Registration</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Department</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Semester</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Program</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for student in students %}
+                    <tr style="border-bottom: 1px solid var(--card-border); transition: background 0.2s ease;" 
+                        onmouseover="this.style.background='var(--bg-secondary)'" 
+                        onmouseout="this.style.background='transparent'">
+                        <td style="padding: 12px;">
+                            <strong>{{ student.full_name }}</strong>
+                        </td>
+                        <td style="padding: 12px;">
+                            <code style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.85rem;">{{ student.reg_no }}</code>
+                        </td>
+                        <td style="padding: 12px;">{{ student.department.name }}</td>
+                        <td style="padding: 12px;">{{ student.semester.name }}</td>
+                        <td style="padding: 12px;">{{ student.get_program_type_display }}</td>
+                        <td style="padding: 12px; text-align: center;">
+                            <span style="display: inline-block; padding: 4px 12px; border-radius: 4px; font-size: 0.85rem; background: {% if student.is_active %}var(--success-bg){% else %}var(--danger-bg){% endif %}; color: {% if student.is_active %}var(--success-color){% else %}var(--danger-color){% endif %}; font-weight: 600;">
+                                {% if student.is_active %}Active{% else %}Inactive{% endif %}
+                            </span>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="6" style="padding: 40px; text-align: center; color: var(--text-secondary);">
+                            No student records found
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid-3" style="margin-top: 40px;">
+        <div class="stat-card">
+            <div class="stat-card-label">Total Students</div>
+            <div class="stat-card-value">{{ students|length }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Active</div>
+            <div class="stat-card-value" style="color: var(--success-color);">{{ students|dictsort:"is_active"|length }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Departments</div>
+            <div class="stat-card-value">{{ departments_count|default:"--" }}</div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

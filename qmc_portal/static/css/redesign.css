@@ -1,0 +1,39 @@
+/* Redesign shared stylesheet - overrides and layout helpers */
+:root{
+    --accent-orange: #ff6b3d;
+    --bg-light: #0f1419;
+    --card-bg: rgba(255,255,255,0.04);
+    --text-primary: #ffffff;
+    --text-muted: #b0b8cc;
+}
+/* Basic layout helpers */
+main{min-height:calc(100vh - 200px);}
+.container{max-width:1600px;margin:0 auto;padding:0 24px;}
+
+/* Hero tweaks to match reference */
+.hero-section{position:relative;min-height:520px;display:flex;align-items:center;}
+.hero-background{position:absolute;inset:0;z-index:1}
+.hero-background img{width:100%;height:100%;object-fit:cover;filter:brightness(0.45)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0.2)100%);z-index:2}
+.hero-content{position:relative;z-index:3;width:100%;padding:64px 24px;display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center}
+.hero-left h1{color:var(--text-primary);font-size:3rem;margin:0 0 12px}
+.hero-left p{color:var(--text-muted);font-size:1.05rem}
+
+/* Right side register/login card */
+.register-card{background:var(--card-bg);border-radius:12px;padding:28px;box-shadow:0 12px 40px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.03)}
+.register-card h3{margin:0 0 12px;color:var(--text-primary)}
+.form-field label{font-weight:600;color:var(--text-primary);font-size:0.95rem}
+.btn-cta{display:inline-block;background:var(--accent-orange);color:#fff;padding:12px 18px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+
+/* Navigation small refinements */
+.nav-bar{background:transparent;padding:18px 0;position:relative}
+.nav-container{display:flex;align-items:center;justify-content:space-between;gap:20px}
+
+/* Footer */
+.portal-footer{padding:28px 0;background:transparent;color:var(--text-muted);text-align:center;border-top:1px solid rgba(255,255,255,0.03)}
+
+/* Responsive */
+@media (max-width:900px){
+    .hero-content{grid-template-columns:1fr;}
+    .nav-center{display:none}
+}

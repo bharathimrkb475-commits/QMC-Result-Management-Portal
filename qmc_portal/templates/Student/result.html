@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+{% block title %}Semester Result - QMC Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1400px; margin: 0 auto; padding: 40px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 34px;">
+<div>
+    <h1>{{ result.semester.name }}</h1>
+    <p style="color: var(--text-secondary); margin-top: 8px; font-size: 16px; font-weight: 500;">
+        Student Name: {{ student.name }}
+    </p>
+</div>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="{% url 'result' %}" class="btn btn-secondary btn-sm">← Back to Overview</a>
+            <a href="{% url 'download_pdf' %}?semester={{ result.semester.id }}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">📥 Download PDF</a>
+            <a href="{% url 'print_result' %}?semester={{ result.semester.id }}" target="_blank" class="btn btn-secondary btn-sm">🖨️ Print</a>
+        </div>
+    </div>
+
+    <div class="grid-4" style="margin-bottom: 32px; gap: 20px;">
+        <div class="stat-card">
+            <div class="stat-card-label">GPA</div>
+            <div class="stat-card-value">{{ result.gpa|default:'--' }}</div>
+            <div class="stat-card-change">Semester performance</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">CGPA</div>
+            <div class="stat-card-value">{{ result.cgpa|default:'--' }}</div>
+            <div class="stat-card-change">Cumulative value</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Classification</div>
+            <div class="stat-card-value">{{ result.classification|default:'--' }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Rank</div>
+            <div class="stat-card-value">#{{ result.rank|default:'--' }}</div>
+            <div class="stat-card-change">College rank</div>
+        </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 32px; gap: 20px;">
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 6px;">Department Rank</p>
+                    <h3 style="margin: 0; font-size: 1.8rem;">#{{ result.department_rank|default:'--' }}</h3>
+                </div>
+                <div style="font-size: 2rem; opacity: 0.35;">🎓</div>
+            </div>
+        </div>
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 6px;">Total Credits</p>
+                    <h3 style="margin: 0; font-size: 1.8rem;">{{ result.total_credits|default:'--' }}</h3>
+                </div>
+                <div style="font-size: 2rem; opacity: 0.35;">⭐</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="overflow-x: auto;">
+        <h3 style="margin-bottom: 20px;">Subject Marks</h3>
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr style="border-bottom: 2px solid var(--card-border);">
+                    <th style="padding: 14px; text-align: left; color: var(--text-secondary);">Code</th>
+                    <th style="padding: 14px; text-align: left; color: var(--text-secondary);">Subject</th>
+                    <th style="padding: 14px; text-align: center; color: var(--text-secondary);">Internal</th>
+                    <th style="padding: 14px; text-align: center; color: var(--text-secondary);">External</th>
+                    <th style="padding: 14px; text-align: center; color: var(--text-secondary);">Total</th>
+                    <th style="padding: 14px; text-align: center; color: var(--text-secondary);">Grade</th>
+                    <th style="padding: 14px; text-align: center; color: var(--text-secondary);">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for mark in marks %}
+                    <tr style="border-bottom: 1px solid var(--card-border);">
+                        <td style="padding: 14px;">{{ mark.subject.code }}</td>
+                        <td style="padding: 14px;">{{ mark.subject.name }}</td>
+                        <td style="padding: 14px; text-align: center;">{{ mark.internal_marks }}</td>
+                        <td style="padding: 14px; text-align: center;">{{ mark.external_marks }}</td>
+                        <td style="padding: 14px; text-align: center; font-weight: 600;">{{ mark.total }}</td>
+                        <td style="padding: 14px; text-align: center;">
+                            <span style="display: inline-flex; align-items: center; justify-content: center; min-width: 72px; padding: 5px 10px; border-radius: 999px; background: var(--accent-primary); color: #fff; font-size: 0.9rem;">{{ mark.letter_grade }}</span>
+                        </td>
+                        <td style="padding: 14px; text-align: center; color: {% if mark.status == 'Pass' %}var(--success-color){% else %}var(--danger-color){% endif %};">{{ mark.status }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="7" style="padding: 32px; text-align: center; color: var(--text-secondary);">No marks have been recorded for this semester yet.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div style="padding: 18px 0 0; display: flex; justify-content: flex-end; color: var(--text-secondary); font-size: 0.95rem;">Total Subjects: {{ marks|length }}</div>
+    </div>
+
+    {% if notifications %}
+        <div class="card" style="margin-top: 36px;">
+            <h3 style="margin-bottom: 18px;">📢 Recent College Notices</h3>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+                {% for note in notifications %}
+                    <li style="padding: 14px 0; border-bottom: 1px solid var(--card-border);">
+                        <p style="margin: 0; font-weight: 600;">{{ note.title }}</p>
+                        <p style="margin: 6px 0 0; color: var(--text-secondary);">{{ note.created_at|date:'M d, Y' }}</p>
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+</section>
+{% endblock %}
+

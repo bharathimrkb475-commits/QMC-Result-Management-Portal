@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block title %}User Management - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>User Management</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Manage administrator accounts, roles, and permissions</p>
+    </div>
+
+    <!-- Users Table -->
+    <div class="card" style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr style="border-bottom: 2px solid var(--card-border);">
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Username</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Email</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Staff</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Active</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for user in users %}
+                    <tr style="border-bottom: 1px solid var(--card-border); transition: background 0.2s ease;" 
+                        onmouseover="this.style.background='var(--bg-secondary)'" 
+                        onmouseout="this.style.background='transparent'">
+                        <td style="padding: 12px;">
+                            <strong>{{ user.username }}</strong>
+                        </td>
+                        <td style="padding: 12px;">{{ user.email }}</td>
+                        <td style="padding: 12px; text-align: center;">
+                            {% if user.is_staff %}
+                                <span style="color: var(--success-color); font-weight: 600;">✓ Yes</span>
+                            {% else %}
+                                <span style="color: var(--text-muted);">No</span>
+                            {% endif %}
+                        </td>
+                        <td style="padding: 12px; text-align: center;">
+                            <span style="display: inline-block; padding: 4px 12px; border-radius: 4px; font-size: 0.85rem; background: {% if user.is_active %}var(--success-bg){% else %}var(--danger-bg){% endif %}; color: {% if user.is_active %}var(--success-color){% else %}var(--danger-color){% endif %}; font-weight: 600;">
+                                {% if user.is_active %}Active{% else %}Inactive{% endif %}
+                            </span>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="4" style="padding: 40px; text-align: center; color: var(--text-secondary);">
+                            No admin users available
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}
+

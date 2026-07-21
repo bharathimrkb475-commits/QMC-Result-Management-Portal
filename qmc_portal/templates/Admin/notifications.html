@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}Notifications - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Notification Center</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Send announcements to students and staff</p>
+    </div>
+
+    <!-- Create Notification Form -->
+    <div class="card" style="margin-bottom: 40px;">
+        <h3 style="margin-bottom: 24px;">📢 Send New Notification</h3>
+        <form method="post" style="display: grid; gap: 16px;">
+            {% csrf_token %}
+            <div class="form-field">
+                {{ form.title.label_tag }}
+                {{ form.title }}
+            </div>
+            <div class="form-field">
+                {{ form.message.label_tag }}
+                {{ form.message }}
+            </div>
+            <div class="form-field">
+                {{ form.department.label_tag }}
+                {{ form.department }}
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                {{ form.show_to_students }}
+                {{ form.show_to_students.label_tag }}
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send Notification</button>
+        </form>
+    </div>
+
+    <!-- Recent Notifications -->
+    <h2 style="margin-bottom: 24px;">Recent Notifications</h2>
+    <div style="display: grid; gap: 16px;">
+        {% for note in notifications %}
+            <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 12px;">
+                    <h3 class="card-title">{{ note.title }}</h3>
+                    <span style="color: var(--text-secondary); font-size: 0.85rem;">{{ note.created_at|date:'M d, Y H:i' }}</span>
+                </div>
+                <p style="color: var(--text-secondary); margin: 12px 0;">{{ note.message|truncatewords:50 }}</p>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--card-border);">
+                    <span style="color: var(--text-muted); font-size: 0.85rem;">{{ note.department.name }}</span>
+                    <span style="display: inline-block; background: {% if note.show_to_students %}var(--success-bg){% else %}var(--warning-bg){% endif %}; color: {% if note.show_to_students %}var(--success-color){% else %}var(--warning-color){% endif %}; padding: 4px 12px; border-radius: 4px; font-size: 0.85rem;">
+                        {% if note.show_to_students %}👥 Students{% else %}👤 Staff Only{% endif %}
+                    </span>
+                </div>
+            </div>
+        {% empty %}
+            <div class="card" style="text-align: center; padding: 40px;">
+                <p style="color: var(--text-secondary);">No notifications have been created yet</p>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
+

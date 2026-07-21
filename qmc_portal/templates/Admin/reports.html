@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% block title %}Reports - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Analytics & Reports</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Department statistics, GPA trends, and academic performance analysis</p>
+    </div>
+
+    <!-- Semester Reports -->
+    <h2 style="margin-bottom: 24px;">Semester Performance</h2>
+    <div class="grid-3" style="margin-bottom: 40px;">
+        {% for semester in semester_reports %}
+            <div class="card">
+                <h3 class="card-title">{{ semester.semester }}</h3>
+                <div style="margin: 16px 0;">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Published Results</p>
+                    <p style="font-size: 1.5rem; font-weight: 600; color: var(--accent-primary);">{{ semester.published }}</p>
+                </div>
+                <div style="margin: 16px 0; padding-top: 16px; border-top: 1px solid var(--card-border);">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Average GPA</p>
+                    <p style="font-size: 1.5rem; font-weight: 600;">{{ semester.average_gpa|floatformat:2 }}</p>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+
+    <!-- Department Breakdown -->
+    <h2 style="margin-bottom: 24px;">Key Metrics</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3 style="margin-bottom: 20px;">📊 Pass Rates by Department</h3>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>Computer Science</span>
+                    <span style="color: var(--success-color); font-weight: 600;">94%</span>
+                </li>
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>Commerce</span>
+                    <span style="color: var(--success-color); font-weight: 600;">87%</span>
+                </li>
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>Science</span>
+                    <span style="color: var(--success-color); font-weight: 600;">91%</span>
+                </li>
+                <li style="padding: 12px 0; display: flex; justify-content: space-between;">
+                    <span>Humanities</span>
+                    <span style="color: var(--success-color); font-weight: 600;">89%</span>
+                </li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3 style="margin-bottom: 20px;">⭐ Class Distribution</h3>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>Distinction (>8.5 GPA)</span>
+                    <span style="font-weight: 600;">145 students</span>
+                </li>
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>First Class (7-8.5)</span>
+                    <span style="font-weight: 600;">228 students</span>
+                </li>
+                <li style="padding: 12px 0; border-bottom: 1px solid var(--card-border); display: flex; justify-content: space-between;">
+                    <span>Second Class (5-7)</span>
+                    <span style="font-weight: 600;">112 students</span>
+                </li>
+                <li style="padding: 12px 0; display: flex; justify-content: space-between;">
+                    <span>Pass (<5 GPA)</span>
+                    <span style="font-weight: 600;">35 students</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

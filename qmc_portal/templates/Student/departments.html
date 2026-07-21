@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block title %}Departments - My Results{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Departments</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Select a department to view your semester results and performance</p>
+    </div>
+
+    <!-- Departments Grid -->
+    <div class="grid-3">
+        {% for department in departments %}
+            <a href="{% url 'semester_select' %}" style="text-decoration: none;">
+                <div class="card" style="cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+                     onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 16px 40px rgba(255, 107, 61, 0.15)'" 
+                     onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="font-size: 2.5rem; margin-bottom: 16px;">🏫</div>
+                    <h3 class="card-title">{{ department.name }}</h3>
+                    <p style="color: var(--text-secondary); margin: 12px 0;">{{ department.code }}</p>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Click to view your results</p>
+                </div>
+            </a>
+        {% empty %}
+            <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
+                <p style="color: var(--text-secondary);">No departments available</p>
+            </div>
+        {% endfor %}
+    </div>
+
+    <!-- Quick Stats -->
+    <div style="margin-top: 60px;">
+        <h2 style="margin-bottom: 24px;">Your Academic Overview</h2>
+        <div class="grid-3">
+            <div class="stat-card">
+                <div class="stat-card-label">Departments</div>
+                <div class="stat-card-value">{{ departments.count }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-card-label">Last Checked</div>
+                <div class="stat-card-value">Today</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-card-label">Results Status</div>
+                <div class="stat-card-value" style="color: var(--success-color);">✓ Updated</div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

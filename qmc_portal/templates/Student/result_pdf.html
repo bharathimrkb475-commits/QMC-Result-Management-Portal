@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Result Card</title>
+    <style>
+        body { font-family: Arial, sans-serif; color: #222; margin: 0; padding: 24px; background: #f8f9fb; }
+        .card { background: #ffffff; border: 1px solid #e1e1e6; border-radius: 16px; padding: 32px; }
+        .header { text-align: center; margin-bottom: 24px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; }
+        .header h1 { margin: 0; font-size: 24px; letter-spacing: 0.04em; }
+        .header p { margin: 4px 0 0; color: #555; }
+        .grid-2 { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+        .field { flex: 1 1 calc(50% - 10px); min-width: 180px; margin-bottom: 16px; }
+        .field-title { color: #555; font-size: 12px; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.08em; }
+        .field-value { font-size: 14px; font-weight: 700; margin: 0; color: #111; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+        th, td { padding: 12px 10px; border: 1px solid #e1e1e6; }
+        th { background: #f5f7fb; color: #333; font-weight: 700; text-align: left; }
+        td { color: #333; }
+        td.left { text-align: left; }
+        .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .summary-item { padding: 18px; background: #f5f7fb; border-radius: 14px; text-align: center; }
+        .summary-title { color: #555; font-size: 12px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: 0.08em; }
+        .summary-value { font-size: 18px; font-weight: 700; margin: 0; }
+        .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 28px; color: #555; font-size: 12px; }
+        .signature-box { margin-top: 30px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+        .signature { width: calc(50% - 10px); min-width: 220px; border-top: 1px solid #d8d8d8; padding-top: 12px; text-align: center; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header" style="text-align: center;">
+            <div>
+                <h1>Queen Mary's College</h1>
+                <p>Official Result Card — Semester {{ student.semester.name }}</p>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="field">
+                <p class="field-title">Student Name</p>
+                <p class="field-value">{{ student.full_name }}</p>
+            </div>
+            <div class="field">
+                <p class="field-title">Registration Number</p>
+                <p class="field-value">{{ student.reg_no }}</p>
+            </div>
+            <div class="field">
+                <p class="field-title">Department</p>
+                <p class="field-value">{% if student.department %}{{ student.department.name }}{% else %}Not assigned{% endif %}</p>
+            </div>
+            <div class="field">
+                <p class="field-title">Semester</p>
+                <p class="field-value">{{ student.semester.name }}</p>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Code</th>
+                    <th class="left">Subject Name</th>
+                    <th style="text-align: center;">Internal</th>
+                    <th style="text-align: center;">External</th>
+                    <th style="text-align: center;">Total</th>
+                    <th style="text-align: center;">Grade</th>
+                    <th style="text-align: center;">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for mark in marks %}
+                    <tr>
+                        <td>{{ mark.subject.code }}</td>
+                        <td class="left">{{ mark.subject.name }}</td>
+                        <td style="text-align: center;">{{ mark.internal_marks }}</td>
+                        <td style="text-align: center;">{{ mark.external_marks }}</td>
+                        <td style="text-align: center;">{{ mark.total }}</td>
+                        <td style="text-align: center;">{{ mark.letter_grade }}</td>
+                        <td style="text-align: center;">{{ mark.status }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="7" style="text-align: center; padding: 18px;">No marks available for this semester.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <div class="summary-grid">
+            <div class="summary-item">
+                <p class="summary-title">GPA</p>
+                <p class="summary-value">{{ result.gpa }}</p>
+            </div>
+            <div class="summary-item">
+                <p class="summary-title">CGPA</p>
+                <p class="summary-value">{{ result.cgpa }}</p>
+            </div>
+            <div class="summary-item">
+                <p class="summary-title">Grade</p>
+                <p class="summary-value">{{ result.classification }}</p>
+            </div>
+            <div class="summary-item">
+                <p class="summary-title">Rank</p>
+                <p class="summary-value">#{{ result.rank }}</p>
+            </div>
+        </div>
+
+        <div class="summary-grid">
+            <div class="summary-item" style="grid-column: span 4;">
+                <p class="summary-title">Overall Result</p>
+                <p class="summary-value">{{ result.pass_status }}</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Generated on {{ "today"|date:"M d, Y" }}</p>
+            <p>Total Marks: {{ total_marks }}</p>
+        </div>
+
+        <div class="signature-box">
+            <div class="signature">Principal Signature</div>
+            <div class="signature">College Seal</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,577 @@
+﻿Department,Register_No,Student_Name,Gender,DOB,Semester,Subject_Code,Subject_Name,Internal_Mark,External_Mark,Total_Mark,Subject_Result,Semester_GPA,CGPA,Grade,Department_Rank,Overall_Result
+Tamil,2021001,Ananya A.,Female,01-01-2002,1,TAM101,Classical Tamil,25,42,67,PASS,6.47,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,1,TAM102,Tamil Grammar,15,52,67,PASS,6.47,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,1,TAM103,Modern Tamil Literature,18,49,67,PASS,6.47,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,1,TAM104,Tamil Poetry,17,41,58,PASS,6.47,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,2,TAM201,Classical Tamil,25,69,94,PASS,7.38,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,2,TAM202,Tamil Grammar,16,72,88,PASS,7.38,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,2,TAM203,Modern Tamil Literature,21,37,58,PASS,7.38,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,2,TAM204,Tamil Poetry,15,40,55,PASS,7.38,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,3,TAM301,Classical Tamil,18,49,67,PASS,6.85,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,3,TAM302,Tamil Grammar,23,20,43,FAIL,6.85,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,3,TAM303,Modern Tamil Literature,23,47,70,PASS,6.85,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,3,TAM304,Tamil Poetry,25,69,94,PASS,6.85,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,4,TAM401,Classical Tamil,21,49,70,PASS,7.42,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,4,TAM402,Tamil Grammar,22,72,94,PASS,7.42,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,4,TAM403,Modern Tamil Literature,19,35,54,PASS,7.42,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,4,TAM404,Tamil Poetry,17,62,79,PASS,7.42,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,5,TAM501,Classical Tamil,20,52,72,PASS,6.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,5,TAM502,Tamil Grammar,17,48,65,PASS,6.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,5,TAM503,Modern Tamil Literature,20,41,61,PASS,6.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,5,TAM504,Tamil Poetry,16,59,75,PASS,6.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,6,TAM601,Classical Tamil,16,57,73,PASS,7.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,6,TAM602,Tamil Grammar,20,73,93,PASS,7.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,6,TAM603,Modern Tamil Literature,19,37,56,PASS,7.83,,,,FAIL
+Tamil,2021001,Ananya A.,Female,01-01-2002,6,TAM604,Tamil Poetry,22,69,91,PASS,7.83,,,,FAIL
+English,2021002,Divya B.,Female,02-02-2003,1,ENG101,English Poetry,16,59,75,PASS,8.43,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,1,ENG102,English Drama,16,70,86,PASS,8.43,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,1,ENG103,Linguistics,19,75,94,PASS,8.43,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,1,ENG104,Literary Criticism,24,58,82,PASS,8.43,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,2,ENG201,English Poetry,24,47,71,PASS,6.42,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,2,ENG202,English Drama,16,37,53,PASS,6.42,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,2,ENG203,Linguistics,25,49,74,PASS,6.42,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,2,ENG204,Literary Criticism,19,40,59,PASS,6.42,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,3,ENG301,English Poetry,18,41,59,PASS,7.35,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,3,ENG302,English Drama,21,52,73,PASS,7.35,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,3,ENG303,Linguistics,22,75,97,PASS,7.35,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,3,ENG304,Literary Criticism,20,45,65,PASS,7.35,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,4,ENG401,English Poetry,20,57,77,PASS,7.75,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,4,ENG402,English Drama,18,52,70,PASS,7.75,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,4,ENG403,Linguistics,25,39,64,PASS,7.75,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,4,ENG404,Literary Criticism,24,75,99,PASS,7.75,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,5,ENG501,English Poetry,17,69,86,PASS,8.1,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,5,ENG502,English Drama,18,45,63,PASS,8.1,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,5,ENG503,Linguistics,22,59,81,PASS,8.1,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,5,ENG504,Literary Criticism,19,75,94,PASS,8.1,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,6,ENG601,English Poetry,23,49,72,PASS,7.15,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,6,ENG602,English Drama,25,55,80,PASS,7.15,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,6,ENG603,Linguistics,15,49,64,PASS,7.15,7.53,A,1,PASS
+English,2021002,Divya B.,Female,02-02-2003,6,ENG604,Literary Criticism,15,55,70,PASS,7.15,7.53,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,1,HIN101,Hindi Sahitya,21,52,73,PASS,7.5,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,1,HIN102,Hindi Grammar,16,48,64,PASS,7.5,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,1,HIN103,Modern Hindi Poetry,24,55,79,PASS,7.5,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,1,HIN104,Translation Studies,18,66,84,PASS,7.5,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,2,HIN201,Hindi Sahitya,21,64,85,PASS,7.8,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,2,HIN202,Hindi Grammar,17,51,68,PASS,7.8,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,2,HIN203,Modern Hindi Poetry,17,50,67,PASS,7.8,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,2,HIN204,Translation Studies,23,69,92,PASS,7.8,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,3,HIN301,Hindi Sahitya,19,72,91,PASS,8.1,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,3,HIN302,Hindi Grammar,21,72,93,PASS,8.1,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,3,HIN303,Modern Hindi Poetry,21,58,79,PASS,8.1,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,3,HIN304,Translation Studies,18,43,61,PASS,8.1,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,4,HIN401,Hindi Sahitya,23,66,89,PASS,6.83,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,4,HIN402,Hindi Grammar,16,38,54,PASS,6.83,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,4,HIN403,Modern Hindi Poetry,16,44,60,PASS,6.83,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,4,HIN404,Translation Studies,25,45,70,PASS,6.83,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,5,HIN501,Hindi Sahitya,25,62,87,PASS,7.95,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,5,HIN502,Hindi Grammar,24,39,63,PASS,7.95,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,5,HIN503,Modern Hindi Poetry,21,59,80,PASS,7.95,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,5,HIN504,Translation Studies,24,64,88,PASS,7.95,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,6,HIN601,Hindi Sahitya,23,51,74,PASS,7.33,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,6,HIN602,Hindi Grammar,23,35,58,PASS,7.33,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,6,HIN603,Modern Hindi Poetry,25,42,67,PASS,7.33,7.58,A,1,PASS
+Hindi,2021003,Harini C.,Female,03-03-2004,6,HIN604,Translation Studies,25,69,94,PASS,7.33,7.58,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,1,TEL101,Telugu Literature,19,56,75,PASS,6.67,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,1,TEL102,Telugu Grammar,16,53,69,PASS,6.67,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,1,TEL103,Folk Literature,21,45,66,PASS,6.67,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,1,TEL104,Poetry Studies,22,35,57,PASS,6.67,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,2,TEL201,Telugu Literature,19,67,86,PASS,8.88,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,2,TEL202,Telugu Grammar,17,67,84,PASS,8.88,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,2,TEL203,Folk Literature,16,75,91,PASS,8.88,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,2,TEL204,Poetry Studies,19,75,94,PASS,8.88,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,3,TEL301,Telugu Literature,23,73,96,PASS,7.85,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,3,TEL302,Telugu Grammar,18,44,62,PASS,7.85,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,3,TEL303,Folk Literature,20,45,65,PASS,7.85,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,3,TEL304,Poetry Studies,23,68,91,PASS,7.85,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,4,TEL401,Telugu Literature,15,73,88,PASS,7.62,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,4,TEL402,Telugu Grammar,20,66,86,PASS,7.62,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,4,TEL403,Folk Literature,15,42,57,PASS,7.62,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,4,TEL404,Poetry Studies,20,54,74,PASS,7.62,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,5,TEL501,Telugu Literature,18,38,56,PASS,6.55,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,5,TEL502,Telugu Grammar,18,71,89,PASS,6.55,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,5,TEL503,Folk Literature,16,40,56,PASS,6.55,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,5,TEL504,Poetry Studies,22,39,61,PASS,6.55,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,6,TEL601,Telugu Literature,23,43,66,PASS,7.58,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,6,TEL602,Telugu Grammar,17,65,82,PASS,7.58,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,6,TEL603,Folk Literature,23,45,68,PASS,7.58,7.52,A,1,PASS
+Telugu,2021004,Keerthana D.,Female,04-04-2002,6,TEL604,Poetry Studies,19,68,87,PASS,7.58,7.52,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,1,SAN101,Sanskrit Grammar,24,62,86,PASS,8.1,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,1,SAN102,Vedic Literature,18,69,87,PASS,8.1,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,1,SAN103,Classical Poetry,18,54,72,PASS,8.1,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,1,SAN104,Epics Study,21,58,79,PASS,8.1,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,2,SAN201,Sanskrit Grammar,22,68,90,PASS,7.33,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,2,SAN202,Vedic Literature,22,42,64,PASS,7.33,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,2,SAN203,Classical Poetry,18,49,67,PASS,7.33,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,2,SAN204,Epics Study,16,56,72,PASS,7.33,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,3,SAN301,Sanskrit Grammar,15,72,87,PASS,7.15,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,3,SAN302,Vedic Literature,23,49,72,PASS,7.15,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,3,SAN303,Classical Poetry,24,49,73,PASS,7.15,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,3,SAN304,Epics Study,15,39,54,PASS,7.15,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,4,SAN401,Sanskrit Grammar,25,38,63,PASS,6.85,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,4,SAN402,Vedic Literature,18,39,57,PASS,6.85,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,4,SAN403,Classical Poetry,15,56,71,PASS,6.85,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,4,SAN404,Epics Study,16,67,83,PASS,6.85,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,5,SAN501,Sanskrit Grammar,18,52,70,PASS,8.4,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,5,SAN502,Vedic Literature,25,66,91,PASS,8.4,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,5,SAN503,Classical Poetry,18,69,87,PASS,8.4,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,5,SAN504,Epics Study,17,71,88,PASS,8.4,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,6,SAN601,Sanskrit Grammar,24,65,89,PASS,7.42,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,6,SAN602,Vedic Literature,18,65,83,PASS,7.42,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,6,SAN603,Classical Poetry,21,47,68,PASS,7.42,7.54,A,1,PASS
+Sanskrit,2021005,Nandhini E.,Female,05-05-2003,6,SAN604,Epics Study,16,41,57,PASS,7.42,7.54,A,1,PASS
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,1,MAT101,Calculus,25,62,87,PASS,7.75,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,1,MAT102,Linear Algebra,20,62,82,PASS,7.75,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,1,MAT103,Differential Equations,21,64,85,PASS,7.75,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,1,MAT104,Real Analysis,15,41,56,PASS,7.75,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,2,MAT201,Calculus,15,60,75,PASS,7.2,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,2,MAT202,Linear Algebra,20,41,61,PASS,7.2,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,2,MAT203,Differential Equations,18,47,65,PASS,7.2,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,2,MAT204,Real Analysis,18,69,87,PASS,7.2,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,3,MAT301,Calculus,22,43,65,PASS,6.53,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,3,MAT302,Linear Algebra,21,24,45,FAIL,6.53,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,3,MAT303,Differential Equations,22,50,72,PASS,6.53,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,3,MAT304,Real Analysis,16,63,79,PASS,6.53,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,4,MAT401,Calculus,23,41,64,PASS,6.65,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,4,MAT402,Linear Algebra,15,69,84,PASS,6.65,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,4,MAT403,Differential Equations,15,40,55,PASS,6.65,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,4,MAT404,Real Analysis,18,45,63,PASS,6.65,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,5,MAT501,Calculus,21,66,87,PASS,7.3,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,5,MAT502,Linear Algebra,22,48,70,PASS,7.3,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,5,MAT503,Differential Equations,21,38,59,PASS,7.3,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,5,MAT504,Real Analysis,17,59,76,PASS,7.3,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,6,MAT601,Calculus,15,59,74,PASS,8.18,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,6,MAT602,Linear Algebra,19,64,83,PASS,8.18,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,6,MAT603,Differential Equations,19,62,81,PASS,8.18,,,,FAIL
+Mathematics,2021006,Priyanka F.,Female,06-06-2004,6,MAT604,Real Analysis,23,66,89,PASS,8.18,,,,FAIL
+Physics,2021007,Sneha G.,Female,07-07-2002,1,PHY101,Mechanics,17,47,64,PASS,6.97,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,1,PHY102,Electromagnetism,19,48,67,PASS,6.97,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,1,PHY103,Quantum Physics,15,72,87,PASS,6.97,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,1,PHY104,Thermodynamics,23,38,61,PASS,6.97,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,2,PHY201,Mechanics,20,38,58,PASS,7.55,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,2,PHY202,Electromagnetism,15,72,87,PASS,7.55,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,2,PHY203,Quantum Physics,22,67,89,PASS,7.55,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,2,PHY204,Thermodynamics,23,45,68,PASS,7.55,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,3,PHY301,Mechanics,15,67,82,PASS,7.47,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,3,PHY302,Electromagnetism,16,46,62,PASS,7.47,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,3,PHY303,Quantum Physics,16,73,89,PASS,7.47,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,3,PHY304,Thermodynamics,16,50,66,PASS,7.47,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,4,PHY401,Mechanics,21,42,63,PASS,8.07,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,4,PHY402,Electromagnetism,24,50,74,PASS,8.07,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,4,PHY403,Quantum Physics,24,73,97,PASS,8.07,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,4,PHY404,Thermodynamics,15,74,89,PASS,8.07,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,5,PHY501,Mechanics,16,61,77,PASS,8.43,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,5,PHY502,Electromagnetism,25,72,97,PASS,8.43,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,5,PHY503,Quantum Physics,24,68,92,PASS,8.43,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,5,PHY504,Thermodynamics,20,51,71,PASS,8.43,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,6,PHY601,Mechanics,18,55,73,PASS,7.12,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,6,PHY602,Electromagnetism,18,51,69,PASS,7.12,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,6,PHY603,Quantum Physics,21,43,64,PASS,7.12,7.6,A,1,PASS
+Physics,2021007,Sneha G.,Female,07-07-2002,6,PHY604,Thermodynamics,25,54,79,PASS,7.12,7.6,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,1,CHE101,Organic Chemistry,22,55,77,PASS,7.22,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,1,CHE102,Inorganic Chemistry,16,35,51,PASS,7.22,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,1,CHE103,Physical Chemistry,22,74,96,PASS,7.22,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,1,CHE104,Analytical Chemistry,24,41,65,PASS,7.22,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,2,CHE201,Organic Chemistry,16,69,85,PASS,7.28,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,2,CHE202,Inorganic Chemistry,18,67,85,PASS,7.28,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,2,CHE203,Physical Chemistry,19,43,62,PASS,7.28,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,2,CHE204,Analytical Chemistry,20,39,59,PASS,7.28,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,3,CHE301,Organic Chemistry,18,58,76,PASS,8.1,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,3,CHE302,Inorganic Chemistry,19,45,64,PASS,8.1,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,3,CHE303,Physical Chemistry,22,69,91,PASS,8.1,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,3,CHE304,Analytical Chemistry,19,74,93,PASS,8.1,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,4,CHE401,Organic Chemistry,25,68,93,PASS,7.65,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,4,CHE402,Inorganic Chemistry,15,70,85,PASS,7.65,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,4,CHE403,Physical Chemistry,19,41,60,PASS,7.65,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,4,CHE404,Analytical Chemistry,17,51,68,PASS,7.65,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,5,CHE501,Organic Chemistry,16,41,57,PASS,6.7,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,5,CHE502,Inorganic Chemistry,23,44,67,PASS,6.7,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,5,CHE503,Physical Chemistry,19,53,72,PASS,6.7,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,5,CHE504,Analytical Chemistry,24,48,72,PASS,6.7,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,6,CHE601,Organic Chemistry,20,48,68,PASS,8.18,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,6,CHE602,Inorganic Chemistry,25,75,100,PASS,8.18,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,6,CHE603,Physical Chemistry,19,67,86,PASS,8.18,7.52,A,1,PASS
+Chemistry,2021008,Vaishnavi H.,Female,08-08-2003,6,CHE604,Analytical Chemistry,22,51,73,PASS,8.18,7.52,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,1,BOT101,Plant Physiology,15,40,55,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,1,BOT102,Taxonomy,25,62,87,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,1,BOT103,Genetics,19,37,56,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,1,BOT104,Ecology,15,56,71,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,2,BOT201,Plant Physiology,17,75,92,PASS,8.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,2,BOT202,Taxonomy,19,45,64,PASS,8.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,2,BOT203,Genetics,22,70,92,PASS,8.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,2,BOT204,Ecology,21,70,91,PASS,8.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,3,BOT301,Plant Physiology,15,42,57,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,3,BOT302,Taxonomy,16,44,60,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,3,BOT303,Genetics,23,37,60,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,3,BOT304,Ecology,20,72,92,PASS,6.72,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,4,BOT401,Plant Physiology,23,44,67,PASS,6.42,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,4,BOT402,Taxonomy,21,43,64,PASS,6.42,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,4,BOT403,Genetics,15,54,69,PASS,6.42,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,4,BOT404,Ecology,20,37,57,PASS,6.42,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,5,BOT501,Plant Physiology,20,48,68,PASS,7.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,5,BOT502,Taxonomy,25,50,75,PASS,7.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,5,BOT503,Genetics,25,41,66,PASS,7.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,5,BOT504,Ecology,20,70,90,PASS,7.47,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,6,BOT601,Plant Physiology,21,74,95,PASS,7.05,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,6,BOT602,Taxonomy,17,50,67,PASS,7.05,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,6,BOT603,Genetics,17,46,63,PASS,7.05,7.14,A,1,PASS
+Botany,2021009,Aarthi I.,Female,09-09-2004,6,BOT604,Ecology,21,36,57,PASS,7.05,7.14,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,1,ZOO101,Animal Physiology,17,56,73,PASS,7.08,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,1,ZOO102,Genetics,21,50,71,PASS,7.08,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,1,ZOO103,Ecology,19,45,64,PASS,7.08,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,1,ZOO104,Evolution,16,59,75,PASS,7.08,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,2,ZOO201,Animal Physiology,15,65,80,PASS,7.3,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,2,ZOO202,Genetics,18,47,65,PASS,7.3,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,2,ZOO203,Ecology,22,57,79,PASS,7.3,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,2,ZOO204,Evolution,19,49,68,PASS,7.3,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,3,ZOO301,Animal Physiology,18,36,54,PASS,6.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,3,ZOO302,Genetics,25,47,72,PASS,6.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,3,ZOO303,Ecology,21,56,77,PASS,6.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,3,ZOO304,Evolution,19,39,58,PASS,6.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,4,ZOO401,Animal Physiology,19,57,76,PASS,7.85,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,4,ZOO402,Genetics,25,67,92,PASS,7.85,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,4,ZOO403,Ecology,21,69,90,PASS,7.85,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,4,ZOO404,Evolution,20,36,56,PASS,7.85,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,5,ZOO501,Animal Physiology,16,51,67,PASS,7.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,5,ZOO502,Genetics,17,72,89,PASS,7.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,5,ZOO503,Ecology,19,37,56,PASS,7.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,5,ZOO504,Evolution,16,73,89,PASS,7.53,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,6,ZOO601,Animal Physiology,21,57,78,PASS,8.15,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,6,ZOO602,Genetics,20,62,82,PASS,8.15,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,6,ZOO603,Ecology,24,67,91,PASS,8.15,7.41,A,1,PASS
+Zoology,2021010,Bhavya J.,Female,10-10-2002,6,ZOO604,Evolution,16,59,75,PASS,8.15,7.41,A,1,PASS
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,1,COM101,Programming in C,24,47,71,PASS,6.88,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,1,COM102,Data Structures,19,37,56,PASS,6.88,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,1,COM103,Operating Systems,21,35,56,PASS,6.88,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,1,COM104,Database Systems,23,69,92,PASS,6.88,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,2,COM201,Programming in C,25,47,72,PASS,7.62,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,2,COM202,Data Structures,20,62,82,PASS,7.62,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,2,COM203,Operating Systems,16,56,72,PASS,7.62,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,2,COM204,Database Systems,24,55,79,PASS,7.62,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,3,COM301,Programming in C,25,42,67,PASS,6.9,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,3,COM302,Data Structures,19,24,43,FAIL,6.9,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,3,COM303,Operating Systems,25,61,86,PASS,6.9,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,3,COM304,Database Systems,20,60,80,PASS,6.9,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,4,COM401,Programming in C,19,70,89,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,4,COM402,Data Structures,17,47,64,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,4,COM403,Operating Systems,21,59,80,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,4,COM404,Database Systems,25,46,71,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,5,COM501,Programming in C,24,71,95,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,5,COM502,Data Structures,19,60,79,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,5,COM503,Operating Systems,23,35,58,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,5,COM504,Database Systems,19,53,72,PASS,7.6,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,6,COM601,Programming in C,18,62,80,PASS,8.55,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,6,COM602,Data Structures,24,73,97,PASS,8.55,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,6,COM603,Operating Systems,25,55,80,PASS,8.55,,,,FAIL
+Computer Science,2021011,Charulatha K.,Female,11-11-2003,6,COM604,Database Systems,22,63,85,PASS,8.55,,,,FAIL
+BCA,2021012,Deepika L.,Female,12-12-2004,1,BCA101,Programming Fundamentals,22,48,70,PASS,7.53,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,1,BCA102,Web Development,23,65,88,PASS,7.53,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,1,BCA103,Java Programming,17,40,57,PASS,7.53,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,1,BCA104,Software Engineering,19,67,86,PASS,7.53,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,2,BCA201,Programming Fundamentals,25,75,100,PASS,8.12,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,2,BCA202,Web Development,24,56,80,PASS,8.12,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,2,BCA203,Java Programming,16,50,66,PASS,8.12,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,2,BCA204,Software Engineering,25,54,79,PASS,8.12,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,3,BCA301,Programming Fundamentals,18,47,65,PASS,6.97,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,3,BCA302,Web Development,17,36,53,PASS,6.97,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,3,BCA303,Java Programming,15,50,65,PASS,6.97,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,3,BCA304,Software Engineering,22,74,96,PASS,6.97,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,4,BCA401,Programming Fundamentals,16,64,80,PASS,8.35,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,4,BCA402,Web Development,21,75,96,PASS,8.35,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,4,BCA403,Java Programming,24,47,71,PASS,8.35,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,4,BCA404,Software Engineering,21,66,87,PASS,8.35,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,5,BCA501,Programming Fundamentals,21,50,71,PASS,6.62,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,5,BCA502,Web Development,17,35,52,PASS,6.62,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,5,BCA503,Java Programming,16,62,78,PASS,6.62,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,5,BCA504,Software Engineering,18,46,64,PASS,6.62,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,6,BCA601,Programming Fundamentals,23,64,87,PASS,7.42,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,6,BCA602,Web Development,15,70,85,PASS,7.42,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,6,BCA603,Java Programming,18,42,60,PASS,7.42,7.5,A,1,PASS
+BCA,2021012,Deepika L.,Female,12-12-2004,6,BCA604,Software Engineering,22,43,65,PASS,7.42,7.5,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,1,BSC101,Computer Networks,22,68,90,PASS,9,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,1,BSC102,Python Programming,23,73,96,PASS,9,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,1,BSC103,Cloud Computing,20,63,83,PASS,9,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,1,BSC104,Cyber Security,24,67,91,PASS,9,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,2,BSC201,Computer Networks,21,70,91,PASS,7.8,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,2,BSC202,Python Programming,22,45,67,PASS,7.8,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,2,BSC203,Cloud Computing,22,63,85,PASS,7.8,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,2,BSC204,Cyber Security,19,50,69,PASS,7.8,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,3,BSC301,Computer Networks,25,52,77,PASS,8.07,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,3,BSC302,Python Programming,23,66,89,PASS,8.07,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,3,BSC303,Cloud Computing,25,50,75,PASS,8.07,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,3,BSC304,Cyber Security,19,63,82,PASS,8.07,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,4,BSC401,Computer Networks,16,53,69,PASS,6.92,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,4,BSC402,Python Programming,18,52,70,PASS,6.92,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,4,BSC403,Cloud Computing,20,55,75,PASS,6.92,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,4,BSC404,Cyber Security,23,40,63,PASS,6.92,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,5,BSC501,Computer Networks,17,44,61,PASS,7,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,5,BSC502,Python Programming,18,59,77,PASS,7,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,5,BSC503,Cloud Computing,17,48,65,PASS,7,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,5,BSC504,Cyber Security,16,61,77,PASS,7,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,6,BSC601,Computer Networks,21,56,77,PASS,7.55,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,6,BSC602,Python Programming,23,64,87,PASS,7.55,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,6,BSC603,Cloud Computing,21,38,59,PASS,7.55,7.72,A,1,PASS
+BSc IT,2021013,Esha M.,Female,13-01-2002,6,BSC604,Cyber Security,18,61,79,PASS,7.55,7.72,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,1,COM101,Financial Accounting,21,72,93,PASS,8.43,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,1,COM102,Cost Accounting,15,71,86,PASS,8.43,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,1,COM103,Auditing,21,65,86,PASS,8.43,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,1,COM104,Business Finance,15,57,72,PASS,8.43,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,2,COM201,Financial Accounting,19,59,78,PASS,8.7,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,2,COM202,Cost Accounting,21,69,90,PASS,8.7,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,2,COM203,Auditing,23,73,96,PASS,8.7,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,2,COM204,Business Finance,18,66,84,PASS,8.7,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,3,COM301,Financial Accounting,18,52,70,PASS,7.78,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,3,COM302,Cost Accounting,21,66,87,PASS,7.78,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,3,COM303,Auditing,15,59,74,PASS,7.78,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,3,COM304,Business Finance,20,60,80,PASS,7.78,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,4,COM401,Financial Accounting,17,64,81,PASS,8.1,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,4,COM402,Cost Accounting,17,74,91,PASS,8.1,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,4,COM403,Auditing,23,36,59,PASS,8.1,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,4,COM404,Business Finance,21,72,93,PASS,8.1,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,5,COM501,Financial Accounting,24,36,60,PASS,6.85,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,5,COM502,Cost Accounting,16,62,78,PASS,6.85,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,5,COM503,Auditing,17,64,81,PASS,6.85,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,5,COM504,Business Finance,17,38,55,PASS,6.85,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,6,COM601,Financial Accounting,19,59,78,PASS,7.55,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,6,COM602,Cost Accounting,20,48,68,PASS,7.55,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,6,COM603,Auditing,22,55,77,PASS,7.55,7.9,A,1,PASS
+Commerce,2021014,Gayathri N.,Female,14-02-2003,6,COM604,Business Finance,20,59,79,PASS,7.55,7.9,A,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,1,BBA101,Management Principles,19,61,80,PASS,6.45,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,1,BBA102,Marketing,19,40,59,PASS,6.45,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,1,BBA103,Human Resources,22,36,58,PASS,6.45,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,1,BBA104,Business Strategy,23,38,61,PASS,6.45,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,2,BBA201,Management Principles,20,49,69,PASS,6.5,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,2,BBA202,Marketing,25,39,64,PASS,6.5,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,2,BBA203,Human Resources,25,37,62,PASS,6.5,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,2,BBA204,Business Strategy,15,50,65,PASS,6.5,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,3,BBA301,Management Principles,18,36,54,PASS,6.17,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,3,BBA302,Marketing,24,44,68,PASS,6.17,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,3,BBA303,Human Resources,18,43,61,PASS,6.17,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,3,BBA304,Business Strategy,22,42,64,PASS,6.17,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,4,BBA401,Management Principles,24,48,72,PASS,7.67,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,4,BBA402,Marketing,22,51,73,PASS,7.67,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,4,BBA403,Human Resources,20,45,65,PASS,7.67,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,4,BBA404,Business Strategy,24,73,97,PASS,7.67,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,5,BBA501,Management Principles,16,45,61,PASS,6.78,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,5,BBA502,Marketing,19,41,60,PASS,6.78,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,5,BBA503,Human Resources,24,36,60,PASS,6.78,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,5,BBA504,Business Strategy,19,71,90,PASS,6.78,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,6,BBA601,Management Principles,25,59,84,PASS,7.88,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,6,BBA602,Marketing,21,47,68,PASS,7.88,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,6,BBA603,Human Resources,16,72,88,PASS,7.88,6.91,B+,1,PASS
+BBA,2021015,Hemalatha O.,Female,15-03-2004,6,BBA604,Business Strategy,25,50,75,PASS,7.88,6.91,B+,1,PASS
+Economics,2021016,Ishwarya P.,Female,16-04-2002,1,ECO101,Microeconomics,16,54,70,PASS,8.18,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,1,ECO102,Macroeconomics,25,73,98,PASS,8.18,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,1,ECO103,Econometrics,16,71,87,PASS,8.18,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,1,ECO104,Public Finance,15,57,72,PASS,8.18,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,2,ECO201,Microeconomics,23,62,85,PASS,8.3,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,2,ECO202,Macroeconomics,25,58,83,PASS,8.3,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,2,ECO203,Econometrics,16,67,83,PASS,8.3,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,2,ECO204,Public Finance,25,56,81,PASS,8.3,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,3,ECO301,Microeconomics,15,61,76,PASS,7.12,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,3,ECO302,Macroeconomics,22,26,48,FAIL,7.12,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,3,ECO303,Econometrics,20,75,95,PASS,7.12,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,3,ECO304,Public Finance,22,44,66,PASS,7.12,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,4,ECO401,Microeconomics,21,46,67,PASS,8.03,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,4,ECO402,Macroeconomics,23,52,75,PASS,8.03,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,4,ECO403,Econometrics,24,69,93,PASS,8.03,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,4,ECO404,Public Finance,22,64,86,PASS,8.03,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,5,ECO501,Microeconomics,21,72,93,PASS,7.67,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,5,ECO502,Macroeconomics,19,55,74,PASS,7.67,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,5,ECO503,Econometrics,18,40,58,PASS,7.67,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,5,ECO504,Public Finance,19,63,82,PASS,7.67,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,6,ECO601,Microeconomics,18,64,82,PASS,8,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,6,ECO602,Macroeconomics,24,74,98,PASS,8,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,6,ECO603,Econometrics,25,59,84,PASS,8,,,,FAIL
+Economics,2021016,Ishwarya P.,Female,16-04-2002,6,ECO604,Public Finance,20,36,56,PASS,8,,,,FAIL
+History,2021017,Janani Q.,Female,17-05-2003,1,HIS101,Ancient History,22,55,77,PASS,7.75,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,1,HIS102,Medieval History,17,66,83,PASS,7.75,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,1,HIS103,Modern History,18,57,75,PASS,7.75,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,1,HIS104,World History,19,56,75,PASS,7.75,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,2,HIS201,Ancient History,19,73,92,PASS,8.05,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,2,HIS202,Medieval History,19,70,89,PASS,8.05,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,2,HIS203,Modern History,15,68,83,PASS,8.05,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,2,HIS204,World History,18,40,58,PASS,8.05,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,3,HIS301,Ancient History,18,61,79,PASS,8.62,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,3,HIS302,Medieval History,22,70,92,PASS,8.62,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,3,HIS303,Modern History,18,65,83,PASS,8.62,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,3,HIS304,World History,25,66,91,PASS,8.62,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,4,HIS401,Ancient History,22,36,58,PASS,6.92,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,4,HIS402,Medieval History,16,53,69,PASS,6.92,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,4,HIS403,Modern History,18,60,78,PASS,6.92,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,4,HIS404,World History,18,54,72,PASS,6.92,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,5,HIS501,Ancient History,25,72,97,PASS,8.88,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,5,HIS502,Medieval History,20,65,85,PASS,8.88,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,5,HIS503,Modern History,23,68,91,PASS,8.88,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,5,HIS504,World History,20,62,82,PASS,8.88,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,6,HIS601,Ancient History,23,56,79,PASS,7.6,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,6,HIS602,Medieval History,20,64,84,PASS,7.6,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,6,HIS603,Modern History,19,54,73,PASS,7.6,7.97,A,1,PASS
+History,2021017,Janani Q.,Female,17-05-2003,6,HIS604,World History,19,49,68,PASS,7.6,7.97,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,1,POL101,Political Theory,16,47,63,PASS,6.5,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,1,POL102,Indian Polity,20,42,62,PASS,6.5,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,1,POL103,International Relations,23,46,69,PASS,6.5,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,1,POL104,Public Administration,18,48,66,PASS,6.5,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,2,POL201,Political Theory,22,52,74,PASS,7.65,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,2,POL202,Indian Polity,24,68,92,PASS,7.65,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,2,POL203,International Relations,24,53,77,PASS,7.65,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,2,POL204,Public Administration,16,47,63,PASS,7.65,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,3,POL301,Political Theory,19,49,68,PASS,6.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,3,POL302,Indian Polity,20,46,66,PASS,6.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,3,POL303,International Relations,19,35,54,PASS,6.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,3,POL304,Public Administration,23,43,66,PASS,6.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,4,POL401,Political Theory,19,37,56,PASS,7.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,4,POL402,Indian Polity,15,70,85,PASS,7.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,4,POL403,International Relations,19,43,62,PASS,7.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,4,POL404,Public Administration,25,66,91,PASS,7.35,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,5,POL501,Political Theory,16,35,51,PASS,7.33,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,5,POL502,Indian Polity,24,53,77,PASS,7.33,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,5,POL503,International Relations,22,65,87,PASS,7.33,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,5,POL504,Public Administration,22,56,78,PASS,7.33,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,6,POL601,Political Theory,17,38,55,PASS,7.03,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,6,POL602,Indian Polity,19,65,84,PASS,7.03,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,6,POL603,International Relations,16,39,55,PASS,7.03,7.04,A,1,PASS
+Political Science,2021018,Kavitha R.,Female,18-06-2004,6,POL604,Public Administration,21,66,87,PASS,7.03,7.04,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,1,PSY101,Cognitive Psychology,16,71,87,PASS,7.22,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,1,PSY102,Social Psychology,25,38,63,PASS,7.22,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,1,PSY103,Developmental Psychology,17,44,61,PASS,7.22,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,1,PSY104,Research Methods,24,54,78,PASS,7.22,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,2,PSY201,Cognitive Psychology,16,50,66,PASS,8.6,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,2,PSY202,Social Psychology,16,70,86,PASS,8.6,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,2,PSY203,Developmental Psychology,21,73,94,PASS,8.6,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,2,PSY204,Research Methods,24,74,98,PASS,8.6,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,3,PSY301,Cognitive Psychology,18,68,86,PASS,8.3,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,3,PSY302,Social Psychology,21,63,84,PASS,8.3,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,3,PSY303,Developmental Psychology,22,54,76,PASS,8.3,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,3,PSY304,Research Methods,24,62,86,PASS,8.3,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,4,PSY401,Cognitive Psychology,19,71,90,PASS,7.75,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,4,PSY402,Social Psychology,24,38,62,PASS,7.75,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,4,PSY403,Developmental Psychology,24,41,65,PASS,7.75,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,4,PSY404,Research Methods,18,75,93,PASS,7.75,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,5,PSY501,Cognitive Psychology,18,51,69,PASS,7.2,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,5,PSY502,Social Psychology,25,40,65,PASS,7.2,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,5,PSY503,Developmental Psychology,17,50,67,PASS,7.2,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,5,PSY504,Research Methods,17,70,87,PASS,7.2,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,6,PSY601,Cognitive Psychology,16,45,61,PASS,7.67,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,6,PSY602,Social Psychology,15,61,76,PASS,7.67,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,6,PSY603,Developmental Psychology,22,73,95,PASS,7.67,7.79,A,1,PASS
+Psychology,2021019,Lavanya S.,Female,19-07-2002,6,PSY604,Research Methods,22,53,75,PASS,7.67,7.79,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,1,MIC101,Microbial Genetics,15,49,64,PASS,6.78,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,1,MIC102,Immunology,19,53,72,PASS,6.78,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,1,MIC103,Virology,22,39,61,PASS,6.78,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,1,MIC104,Industrial Microbiology,25,49,74,PASS,6.78,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,2,MIC201,Microbial Genetics,19,75,94,PASS,7.5,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,2,MIC202,Immunology,24,47,71,PASS,7.5,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,2,MIC203,Virology,21,42,63,PASS,7.5,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,2,MIC204,Industrial Microbiology,23,49,72,PASS,7.5,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,3,MIC301,Microbial Genetics,25,44,69,PASS,6.42,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,3,MIC302,Immunology,19,44,63,PASS,6.42,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,3,MIC303,Virology,16,38,54,PASS,6.42,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,3,MIC304,Industrial Microbiology,17,54,71,PASS,6.42,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,4,MIC401,Microbial Genetics,24,71,95,PASS,8.4,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,4,MIC402,Immunology,19,63,82,PASS,8.4,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,4,MIC403,Virology,16,64,80,PASS,8.4,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,4,MIC404,Industrial Microbiology,19,60,79,PASS,8.4,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,5,MIC501,Microbial Genetics,19,67,86,PASS,7.45,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,5,MIC502,Immunology,23,66,89,PASS,7.45,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,5,MIC503,Virology,22,40,62,PASS,7.45,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,5,MIC504,Industrial Microbiology,24,37,61,PASS,7.45,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,6,MIC601,Microbial Genetics,21,55,76,PASS,7.38,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,6,MIC602,Immunology,24,51,75,PASS,7.38,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,6,MIC603,Virology,15,40,55,PASS,7.38,7.32,A,1,PASS
+Microbiology,2021020,Meghana T.,Female,20-08-2003,6,MIC604,Industrial Microbiology,18,71,89,PASS,7.38,7.32,A,1,PASS
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,1,BIO101,Genetic Engineering,24,36,60,PASS,7,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,1,BIO102,Bioprocess Technology,25,52,77,PASS,7,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,1,BIO103,Molecular Biology,24,37,61,PASS,7,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,1,BIO104,Bioinformatics,17,65,82,PASS,7,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,2,BIO201,Genetic Engineering,23,63,86,PASS,8.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,2,BIO202,Bioprocess Technology,19,46,65,PASS,8.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,2,BIO203,Molecular Biology,24,62,86,PASS,8.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,2,BIO204,Bioinformatics,25,66,91,PASS,8.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,3,BIO301,Genetic Engineering,16,65,81,PASS,6.5,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,3,BIO302,Bioprocess Technology,20,25,45,FAIL,6.5,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,3,BIO303,Molecular Biology,20,41,61,PASS,6.5,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,3,BIO304,Bioinformatics,17,56,73,PASS,6.5,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,4,BIO401,Genetic Engineering,21,66,87,PASS,7.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,4,BIO402,Bioprocess Technology,19,60,79,PASS,7.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,4,BIO403,Molecular Biology,23,37,60,PASS,7.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,4,BIO404,Bioinformatics,22,40,62,PASS,7.2,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,5,BIO501,Genetic Engineering,20,51,71,PASS,7.62,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,5,BIO502,Bioprocess Technology,20,42,62,PASS,7.62,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,5,BIO503,Molecular Biology,21,67,88,PASS,7.62,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,5,BIO504,Bioinformatics,15,69,84,PASS,7.62,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,6,BIO601,Genetic Engineering,22,61,83,PASS,7.9,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,6,BIO602,Bioprocess Technology,15,47,62,PASS,7.9,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,6,BIO603,Molecular Biology,23,58,81,PASS,7.9,,,,FAIL
+Biotechnology,2021021,Nivetha U.,Female,21-09-2004,6,BIO604,Bioinformatics,24,66,90,PASS,7.9,,,,FAIL
+Statistics,2021022,Oviya V.,Female,22-10-2002,1,STA101,Probability Theory,25,63,88,PASS,7.75,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,1,STA102,Sampling Techniques,15,48,63,PASS,7.75,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,1,STA103,Regression Analysis,19,70,89,PASS,7.75,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,1,STA104,Statistical Inference,17,53,70,PASS,7.75,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,2,STA201,Probability Theory,22,66,88,PASS,7.53,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,2,STA202,Sampling Techniques,16,36,52,PASS,7.53,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,2,STA203,Regression Analysis,25,73,98,PASS,7.53,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,2,STA204,Statistical Inference,18,45,63,PASS,7.53,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,3,STA301,Probability Theory,19,70,89,PASS,7.38,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,3,STA302,Sampling Techniques,15,70,85,PASS,7.38,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,3,STA303,Regression Analysis,21,40,61,PASS,7.38,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,3,STA304,Statistical Inference,18,42,60,PASS,7.38,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,4,STA401,Probability Theory,22,42,64,PASS,7.08,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,4,STA402,Sampling Techniques,25,44,69,PASS,7.08,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,4,STA403,Regression Analysis,22,53,75,PASS,7.08,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,4,STA404,Statistical Inference,23,52,75,PASS,7.08,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,5,STA501,Probability Theory,21,65,86,PASS,8.15,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,5,STA502,Sampling Techniques,22,50,72,PASS,8.15,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,5,STA503,Regression Analysis,22,70,92,PASS,8.15,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,5,STA504,Statistical Inference,17,59,76,PASS,8.15,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,6,STA601,Probability Theory,18,73,91,PASS,7.55,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,6,STA602,Sampling Techniques,23,43,66,PASS,7.55,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,6,STA603,Regression Analysis,16,52,68,PASS,7.55,7.57,A,1,PASS
+Statistics,2021022,Oviya V.,Female,22-10-2002,6,STA604,Statistical Inference,21,56,77,PASS,7.55,7.57,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,1,DAT101,Data Analytics,23,52,75,PASS,8.1,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,1,DAT102,Machine Learning Basics,15,53,68,PASS,8.1,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,1,DAT103,Data Visualization,19,72,91,PASS,8.1,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,1,DAT104,Big Data,24,66,90,PASS,8.1,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,2,DAT201,Data Analytics,17,63,80,PASS,8.4,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,2,DAT202,Machine Learning Basics,23,65,88,PASS,8.4,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,2,DAT203,Data Visualization,20,56,76,PASS,8.4,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,2,DAT204,Big Data,23,69,92,PASS,8.4,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,3,DAT301,Data Analytics,21,64,85,PASS,7.78,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,3,DAT302,Machine Learning Basics,20,47,67,PASS,7.78,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,3,DAT303,Data Visualization,18,71,89,PASS,7.78,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,3,DAT304,Big Data,21,49,70,PASS,7.78,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,4,DAT401,Data Analytics,21,37,58,PASS,7.3,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,4,DAT402,Machine Learning Basics,20,65,85,PASS,7.3,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,4,DAT403,Data Visualization,21,59,80,PASS,7.3,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,4,DAT404,Big Data,25,44,69,PASS,7.3,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,5,DAT501,Data Analytics,22,37,59,PASS,7.55,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,5,DAT502,Machine Learning Basics,17,67,84,PASS,7.55,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,5,DAT503,Data Visualization,24,56,80,PASS,7.55,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,5,DAT504,Big Data,16,63,79,PASS,7.55,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,6,DAT601,Data Analytics,16,68,84,PASS,7.2,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,6,DAT602,Machine Learning Basics,22,35,57,PASS,7.2,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,6,DAT603,Data Visualization,17,61,78,PASS,7.2,7.72,A,1,PASS
+Data Science,2021023,Pavithra W.,Female,23-11-2003,6,DAT604,Big Data,25,44,69,PASS,7.2,7.72,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,1,AI101,Artificial Intelligence,16,65,81,PASS,7.62,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,1,AI102,Machine Learning,19,56,75,PASS,7.62,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,1,AI103,Deep Learning,24,60,84,PASS,7.62,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,1,AI104,Natural Language Processing,25,40,65,PASS,7.62,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,2,AI201,Artificial Intelligence,20,69,89,PASS,7.9,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,2,AI202,Machine Learning,21,55,76,PASS,7.9,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,2,AI203,Deep Learning,25,66,91,PASS,7.9,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,2,AI204,Natural Language Processing,23,37,60,PASS,7.9,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,3,AI301,Artificial Intelligence,24,39,63,PASS,7.3,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,3,AI302,Machine Learning,18,75,93,PASS,7.3,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,3,AI303,Deep Learning,25,53,78,PASS,7.3,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,3,AI304,Natural Language Processing,18,40,58,PASS,7.3,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,4,AI401,Artificial Intelligence,21,41,62,PASS,6.25,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,4,AI402,Machine Learning,25,41,66,PASS,6.25,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,4,AI403,Deep Learning,22,45,67,PASS,6.25,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,4,AI404,Natural Language Processing,19,36,55,PASS,6.25,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,5,AI501,Artificial Intelligence,15,55,70,PASS,7.03,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,5,AI502,Machine Learning,15,53,68,PASS,7.03,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,5,AI503,Deep Learning,20,58,78,PASS,7.03,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,5,AI504,Natural Language Processing,21,44,65,PASS,7.03,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,6,AI601,Artificial Intelligence,18,68,86,PASS,7.8,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,6,AI602,Machine Learning,21,71,92,PASS,7.8,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,6,AI603,Deep Learning,25,46,71,PASS,7.8,7.32,A,1,PASS
+AI & ML,2021024,Rithika X.,Female,24-12-2004,6,AI604,Natural Language Processing,17,46,63,PASS,7.8,7.32,A,1,PASS

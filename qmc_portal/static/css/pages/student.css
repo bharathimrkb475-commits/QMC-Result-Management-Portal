@@ -1,0 +1,4 @@
+/* Student-specific minor adjustments */
+.login-card{padding:36px;border-radius:12px}
+.btn-login{background:var(--accent-orange);color:#fff;padding:12px;border-radius:8px;border:none;font-weight:700}
+.forgot-link{display:block;text-align:center;margin-top:12px;color:var(--text-muted)}

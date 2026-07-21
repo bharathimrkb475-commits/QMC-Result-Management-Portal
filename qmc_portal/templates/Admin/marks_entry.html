@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% block title %}Marks Entry - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Marks Entry</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Enter internal and external marks for students</p>
+    </div>
+
+    <!-- Entry Form -->
+    <div class="card" style="margin-bottom: 40px;">
+        <h3 style="margin-bottom: 24px;">📝 Enter Marks</h3>
+        <form method="post" style="display: grid; gap: 16px;">
+            {% csrf_token %}
+            <div class="form-field">
+                {{ form.student.label_tag }}
+                {{ form.student }}
+            </div>
+            <div class="form-field">
+                {{ form.subject.label_tag }}
+                {{ form.subject }}
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                <div class="form-field">
+                    {{ form.internal_marks.label_tag }}
+                    {{ form.internal_marks }}
+                </div>
+                <div class="form-field">
+                    {{ form.external_marks.label_tag }}
+                    {{ form.external_marks }}
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">💾 Save Marks</button>
+        </form>
+    </div>
+
+    <!-- Recent Marks Table -->
+    <div class="card" style="overflow-x: auto;">
+        <h3 style="margin-bottom: 20px;">Recent Entries</h3>
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr style="border-bottom: 2px solid var(--card-border);">
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Student</th>
+                    <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Subject</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Internal</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">External</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Total</th>
+                    <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for mark in marks %}
+                    <tr style="border-bottom: 1px solid var(--card-border); transition: background 0.2s ease;" 
+                        onmouseover="this.style.background='var(--bg-secondary)'" 
+                        onmouseout="this.style.background='transparent'">
+                        <td style="padding: 12px;">{{ mark.student.full_name }}</td>
+                        <td style="padding: 12px;">{{ mark.subject.name }}</td>
+                        <td style="padding: 12px; text-align: center;">{{ mark.internal_marks }}</td>
+                        <td style="padding: 12px; text-align: center;">{{ mark.external_marks }}</td>
+                        <td style="padding: 12px; text-align: center; font-weight: 600;">{{ mark.total }}</td>
+                        <td style="padding: 12px; text-align: center;">
+                            <span style="display: inline-block; background: var(--accent-primary); color: white; padding: 4px 12px; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">{{ mark.letter_grade }}</span>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="6" style="padding: 40px; text-align: center; color: var(--text-secondary);">
+                            No marks entered yet
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}
+

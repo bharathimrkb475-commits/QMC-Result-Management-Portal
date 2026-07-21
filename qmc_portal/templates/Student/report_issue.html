@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% block title %}Report an Issue - QMC Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 900px; margin: 40px auto; padding: 24px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 32px;">
+        <div>
+            <h1 style="margin-bottom: 8px;">Report an Issue</h1>
+            <p class="section-description">Submit any problem or issue you're experiencing with the portal or your results.</p>
+        </div>
+        <a href="{% url 'student_details' %}" class="btn btn-secondary btn-sm">← Back to Dashboard</a>
+    </div>
+
+    {% if messages %}
+        <div style="margin-bottom: 24px;">
+            {% for message in messages %}
+                <div class="alert alert-{% if message.tags %}{{ message.tags }}{% else %}success{% endif %}" style="padding: 16px; border-radius: 8px;">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <div class="card" style="max-width: 700px; margin: 0 auto;">
+        <h2 style="margin-bottom: 24px;">Describe Your Issue</h2>
+        
+        <form method="post" style="display: flex; flex-direction: column; gap: 20px;">
+            {% csrf_token %}
+            
+            <div>
+                <label for="id_subject" style="display: block; margin-bottom: 8px; font-weight: 600;">Subject <span style="color: var(--danger-color);">*</span></label>
+                {{ form.subject }}
+                {% if form.subject.errors %}
+                    <div style="color: var(--danger-color); font-size: 0.9rem; margin-top: 4px;">{{ form.subject.errors }}</div>
+                {% endif %}
+            </div>
+
+            <div>
+                <label for="id_message" style="display: block; margin-bottom: 8px; font-weight: 600;">Message <span style="color: var(--danger-color);">*</span></label>
+                {{ form.message }}
+                {% if form.message.errors %}
+                    <div style="color: var(--danger-color); font-size: 0.9rem; margin-top: 4px;">{{ form.message.errors }}</div>
+                {% endif %}
+            </div>
+
+            <div style="display: flex; gap: 12px; margin-top: 20px;">
+                <button type="submit" class="btn btn-primary btn-block">Submit Issue</button>
+                <a href="{% url 'student_details' %}" class="btn btn-ghost btn-block" style="text-decoration: none; text-align: center;">Cancel</a>
+            </div>
+        </form>
+
+        <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--card-border);">
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">
+                <strong>Note:</strong> Your issue will be reviewed by our staff team. You can check the status of your submitted reports in your dashboard.
+            </p>
+        </div>
+    </div>
+
+    <style>
+        #id_subject {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--card-border);
+            border-radius: 6px;
+            font-size: 1rem;
+            background: var(--card-bg);
+            color: var(--text-primary);
+            font-family: inherit;
+        }
+        
+        #id_message {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--card-border);
+            border-radius: 6px;
+            font-size: 1rem;
+            background: var(--card-bg);
+            color: var(--text-primary);
+            font-family: inherit;
+            resize: vertical;
+        }
+
+        #id_subject:focus,
+        #id_message:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(63, 130, 255, 0.1);
+        }
+    </style>
+</section>
+{% endblock %}

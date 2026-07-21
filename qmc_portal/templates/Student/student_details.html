@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% block title %}Student Dashboard | QMC Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1200px; margin: 40px auto; padding: 24px;">
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+        <div>
+            <h1 style="margin-bottom: 12px;">Welcome back, {{ student.full_name }}</h1>
+            <p class="section-description">Review your student profile, result trend, and semester access in one place.</p>
+        </div>
+        <a href="{% url 'student_logout' %}" class="btn btn-secondary">Sign Out</a>
+    </div>
+
+    <div class="grid-4" style="margin-top: 30px; gap: 20px;">
+        <div class="stat-card">
+            <div class="stat-card-label">Latest GPA</div>
+            <div class="stat-card-value">{{ overview.latest_gpa }}</div>
+            <div class="stat-card-change">Most recent semester</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Total Credits</div>
+            <div class="stat-card-value">{{ overview.total_credits|default:'--' }}</div>
+            <div class="stat-card-change">All attempted credits</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-card-label">Total Semesters</div>
+            <div class="stat-card-value">{{ overview.total_semesters }}</div>
+            <div class="stat-card-change">Available to view</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Earned Credits</div>
+            <div class="stat-card-value">{{ overview.earned_credits|default:'--' }}</div>
+            <div class="stat-card-change">Based on passed subjects</div>
+        </div>
+
+    </div>
+
+    <div class="grid-2" style="margin-top: 32px; gap: 24px;">
+        <div class="card">
+            <h3 class="card-title">Student Profile</h3>
+            <div style="margin-top: 20px; display: grid; gap: 16px;">
+                <div>
+                    <strong>Register Number</strong>
+                    <p class="card-subtitle">{{ student.reg_no }}</p>
+                </div>
+                <div>
+                    <strong>Department</strong>
+                    <p class="card-subtitle">{% if student.department %}{{ student.department.name }}{% else %}Not assigned{% endif %}</p>
+                </div>
+                <div>
+                    <strong>Date of Birth</strong>
+                    <p class="card-subtitle">{{ student.dob }}</p>
+                </div>
+
+            </div>
+        </div>
+        <div class="card">
+            <h3 class="card-title">Quick Actions</h3>
+            <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
+                <a href="{% url 'result' %}" class="btn btn-primary btn-block">View All Semesters</a>
+                <a href="{% url 'notifications' %}" class="btn btn-secondary btn-block">See Notifications</a>
+                <a href="{% url 'report_issue' %}" class="btn btn-ghost btn-block">Report an Issue</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Daily Updates (Frontend) -->
+    <div style="margin-top: 36px;">
+        <h2 style="margin-bottom: 18px;">Result Updates</h2>
+        <div class="grid-2" style="gap: 20px;">
+            {% if updates %}
+                {% for u in updates %}
+                    <div class="card">
+                        <div style="display:flex; justify-content:space-between; align-items:start; gap:12px; margin-bottom: 10px;">
+                            <div>
+                                <h3 class="card-title" style="margin:0; font-size:1.1rem;">{{ u.title }}</h3>
+                                <p class="card-subtitle" style="margin-top:6px;">{{ u.category|title }}</p>
+                            </div>
+                            <span style="color: var(--text-secondary); font-size:0.85rem;">{{ u.published_at|date:'M d, Y' }}</span>
+                        </div>
+                        <p style="color: var(--text-secondary); margin:0;">{{ u.content|truncatewords:35 }}</p>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <div class="card" style="grid-column: 1 / -1; text-align:center; padding:40px;">
+                    <p style="margin:0; color: var(--text-secondary);">No updates available</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+</section>
+{% endblock %}
+

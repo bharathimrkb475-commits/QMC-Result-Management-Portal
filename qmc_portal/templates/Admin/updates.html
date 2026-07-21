@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Daily Updates - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; flex-wrap: wrap; gap: 16px;">
+        <div>
+            <h1>Daily Updates</h1>
+            <p style="color: var(--text-secondary); margin-top: 8px;">Department notices and scheduled announcements</p>
+        </div>
+        <a href="{% url 'create_update' %}" class="btn btn-primary">📝 New Update</a>
+    </div>
+
+    <!-- Updates List -->
+    <div style="display: grid; gap: 16px;">
+        {% for item in updates %}
+            <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 12px;">
+                    <h3 class="card-title">{{ item.title }}</h3>
+                    <span style="display: inline-block; background: var(--bg-secondary); color: var(--text-secondary); padding: 4px 12px; border-radius: 4px; font-size: 0.85rem;">
+                        {{ item.category }}
+                    </span>
+                </div>
+                <p style="color: var(--text-secondary); margin: 12px 0;">{{ item.content|truncatewords:50 }}</p>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--card-border);">
+                    <span style="color: var(--text-muted); font-size: 0.85rem;">{{ item.published_at|date:'M d, Y H:i' }}</span>
+                    <a href="{% url 'update_detail' item.id %}" style="color: var(--accent-primary); text-decoration: none; font-size: 0.9rem;">View →</a>
+                </div>
+            </div>
+        {% empty %}
+            <div class="card" style="text-align: center; padding: 40px;">
+                <p style="color: var(--text-secondary);">No updates published yet</p>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
+

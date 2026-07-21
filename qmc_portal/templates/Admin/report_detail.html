@@ -1,0 +1,133 @@
+{% extends 'base.html' %}
+{% block title %}Report Detail - Admin{% endblock %}
+
+{% block content %}
+<section style="max-width: 1000px; margin: 40px auto; padding: 24px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 32px;">
+        <div>
+            <h1 style="margin-bottom: 8px;">Issue Report Detail</h1>
+            <p class="section-description">Review and respond to student issue.</p>
+        </div>
+        <a href="{% url 'admin_reports' %}" class="btn btn-secondary btn-sm">← Back to Reports</a>
+    </div>
+
+    {% if messages %}
+        <div style="margin-bottom: 24px;">
+            {% for message in messages %}
+                <div class="alert alert-{% if message.tags %}{{ message.tags }}{% else %}success{% endif %}" style="padding: 16px; border-radius: 8px;">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <div class="grid-2" style="gap: 24px; margin-bottom: 24px;">
+        <div class="card">
+            <h3 class="card-title">Student Information</h3>
+            <div style="margin-top: 16px; display: grid; gap: 12px;">
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Registration Number</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">{{ report.student.reg_no }}</p>
+                </div>
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Student Name</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">{{ report.student.full_name }}</p>
+                </div>
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Department</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">{% if report.student.department %}{{ report.student.department.name }}{% else %}Not assigned{% endif %}</p>
+                </div>
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Email</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">{{ report.student.email|default:"Not provided" }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">Report Information</h3>
+            <div style="margin-top: 16px; display: grid; gap: 12px;">
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Status</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">
+                        <span style="display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; font-size: 0.9rem; font-weight: 600;
+                            {% if report.status == 'open' %}
+                                background: #fee2e2; color: #991b1b;
+                            {% elif report.status == 'in_progress' %}
+                                background: #fef3c7; color: #92400e;
+                            {% elif report.status == 'resolved' %}
+                                background: #dcfce7; color: #166534;
+                            {% else %}
+                                background: #f3f4f6; color: #374151;
+                            {% endif %}
+                        ">
+                            {{ report.get_status_display }}
+                        </span>
+                    </p>
+                </div>
+                <div>
+                    <strong style="color: var(--text-secondary); font-size: 0.9rem;">Submitted On</strong>
+                    <p style="margin: 4px 0; font-size: 1rem;">{{ report.created_at|date:"d M Y, g:i A" }}</p>
+                </div>
+                {% if report.responded_by %}
+                    <div>
+                        <strong style="color: var(--text-secondary); font-size: 0.9rem;">Last Updated By</strong>
+                        <p style="margin: 4px 0; font-size: 1rem;">{{ report.responded_by.username }}</p>
+                    </div>
+                    <div>
+                        <strong style="color: var(--text-secondary); font-size: 0.9rem;">Last Updated</strong>
+                        <p style="margin: 4px 0; font-size: 1rem;">{{ report.updated_at|date:"d M Y, g:i A" }}</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 24px;">
+        <h3 class="card-title">Issue Subject</h3>
+        <p style="margin: 12px 0; font-size: 1rem; font-weight: 600;">{{ report.subject }}</p>
+    </div>
+
+    <div class="card" style="margin-bottom: 24px;">
+        <h3 class="card-title">Issue Description</h3>
+        <p style="margin: 12px 0; line-height: 1.6; white-space: pre-wrap;">{{ report.message }}</p>
+    </div>
+
+    {% if report.response %}
+        <div class="card" style="margin-bottom: 24px; background: var(--bg-secondary);">
+            <h3 class="card-title">Staff Response</h3>
+            <p style="margin: 8px 0; font-size: 0.9rem; color: var(--text-secondary);">
+                Response by: <strong>{{ report.responded_by.username }}</strong> on {{ report.updated_at|date:"d M Y" }}
+            </p>
+            <p style="margin: 12px 0; line-height: 1.6; white-space: pre-wrap;">{{ report.response }}</p>
+        </div>
+    {% endif %}
+
+    <div class="card">
+        <h3 class="card-title">Respond to Student</h3>
+        <form method="post" style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
+            {% csrf_token %}
+            
+            <div>
+                <label for="status" style="display: block; margin-bottom: 8px; font-weight: 600;">Update Status</label>
+                <select name="status" id="status" style="width: 100%; padding: 12px; border: 1px solid var(--card-border); border-radius: 6px; background: var(--card-bg); color: var(--text-primary);">
+                    <option value="open" {% if report.status == 'open' %}selected{% endif %}>Open</option>
+                    <option value="in_progress" {% if report.status == 'in_progress' %}selected{% endif %}>In Progress</option>
+                    <option value="resolved" {% if report.status == 'resolved' %}selected{% endif %}>Resolved</option>
+                    <option value="closed" {% if report.status == 'closed' %}selected{% endif %}>Closed</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="response" style="display: block; margin-bottom: 8px; font-weight: 600;">Response Message</label>
+                <textarea name="response" id="response" rows="6" placeholder="Enter your response to the student..." style="width: 100%; padding: 12px; border: 1px solid var(--card-border); border-radius: 6px; background: var(--card-bg); color: var(--text-primary); font-family: inherit; font-size: 1rem; resize: vertical;">{% if report.response %}{{ report.response }}{% endif %}</textarea>
+            </div>
+
+            <div style="display: flex; gap: 12px;">
+                <button type="submit" class="btn btn-primary">Send Response</button>
+                <a href="{% url 'admin_reports' %}" class="btn btn-ghost" style="text-decoration: none; text-align: center;">Cancel</a>
+            </div>
+        </form>
+    </div>
+</section>
+{% endblock %}

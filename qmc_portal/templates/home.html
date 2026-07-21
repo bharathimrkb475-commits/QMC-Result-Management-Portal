@@ -1,0 +1,253 @@
+{% extends 'base.html' %}
+{% block title %}Queen Mary's College - Result Portal{% endblock %}
+
+{% block content %}
+
+<style>
+.hero-section{
+    min-height:100vh;
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url('https://th-i.thgim.com/public/migration_catalog/article10454853.ece/alternates/LANDSCAPE_1200/18MP_QUEEN');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+}
+
+.hero-content{
+    width:100%;
+    max-width:1400px;
+    display:grid;
+    grid-template-columns:1.2fr 0.8fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero-left h1{
+    color:#fff;
+    font-size:4rem;
+    line-height:1.15;
+    font-weight:800;
+    margin-bottom:25px;
+    text-shadow:0 2px 10px rgba(0,0,0,.4);
+}
+
+.hero-left p{
+    color:#fff;
+    font-size:1.2rem;
+    line-height:1.8;
+    max-width:700px;
+}
+
+.action-buttons{
+    display:flex;
+    gap:16px;
+    margin-top:35px;
+}
+
+.glass-btn{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    color:#fff !important;
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.glass-btn:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.login-btn{
+    background:#ff6b3d;
+    color:#fff !important;
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    border:none;
+}
+
+.login-card{
+    background:rgba(255,255,255,0.10);
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+    border:1px solid rgba(255,255,255,0.18);
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.30);
+}
+
+.login-card h2{
+    color:white;
+    margin-bottom:25px;
+}
+
+.form-field{
+    margin-bottom:18px;
+}
+
+.form-field label{
+    display:block;
+    margin-bottom:8px;
+    color:white;
+    font-weight:600;
+}
+
+.form-field input{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,.20);
+    background:rgba(255,255,255,.10);
+    color:white;
+    outline:none;
+}
+
+.form-field input::placeholder{
+    color:rgba(255,255,255,.75);
+}
+
+.btn-block{
+    width:100%;
+}
+
+.help-links{
+    display:flex;
+    gap:12px;
+    margin-top:15px;
+}
+
+.help-links a{
+    flex:1;
+    text-align:center;
+}
+
+@media(max-width:992px){
+
+.hero-content{
+    grid-template-columns:1fr;
+}
+
+.hero-left{
+    text-align:center;
+}
+
+.hero-left h1{
+    font-size:2.5rem;
+}
+
+.action-buttons{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+}
+</style>
+
+<section class="hero-section">
+
+    <div class="hero-content">
+
+        <!-- Left Side -->
+
+        <div class="hero-left">
+
+            <h1>
+                Access Your Semester Results,
+                Rankings & Announcements
+                In One Secure Portal
+            </h1>
+
+            <p>
+                Welcome to Queen Mary's College Student Result Portal.
+                View semester-wise results, monitor academic performance,
+                check rankings, and stay updated with important college
+                announcements through a secure and user-friendly platform.
+            </p>
+
+            <div class="action-buttons">
+
+                <a href="{% url 'student_login' %}"
+                   class="login-btn">
+                   Student Login
+                </a>
+
+                <a href="/admin" class="glass-btn">Admin Login</a>
+
+
+                <a href="{% url 'features' %}"
+                   class="glass-btn">
+                   Explore Features
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side Login -->
+
+        <div class="hero-right">
+
+            <div class="login-card">
+
+                <h2>Student Login</h2>
+
+
+                {% if messages %}
+                    {% for message in messages %}
+                        <div class="alert alert-{% if message.tags %}{{ message.tags }}{% else %}error{% endif %}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+
+                <form method="post">
+
+                    {% csrf_token %}
+
+                    <div class="form-field">
+                        <label>Registration Number</label>
+                        {{ form.reg_no }}
+                    </div>
+
+                    <div class="form-field">
+                        <label>Date of Birth</label>
+                        {{ form.dob }}
+                    </div>
+
+                    <button type="submit"
+                            class="login-btn btn-block">
+                        Login Now
+                    </button>
+
+                    <div class="help-links">
+
+                        <a href="{% url 'report_issue' %}"
+                           class="glass-btn">
+                           Need Help?
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

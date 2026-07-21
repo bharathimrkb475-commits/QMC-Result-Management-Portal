@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}Update Detail | Admin Portal{% endblock %}
+{% block content %}
+<div class="admin-shell">
+    <aside class="admin-sidebar glass-card">
+        <h3>Admin Menu</h3>
+        <nav>
+            <a href="{% url 'admin_dashboard' %}">Dashboard</a>
+            <a href="{% url 'admin_students' %}">Students</a>
+            <a href="{% url 'marks_entry' %}">Marks Entry</a>
+            <a href="{% url 'results' %}">Results</a>
+            <a href="{% url 'publish_results' %}">Publish Results</a>
+            <a href="{% url 'reports' %}">Reports</a>
+            <a href="{% url 'admin_notifications' %}">Notifications</a>
+            <a href="{% url 'updates' %}">Updates</a>
+            <a href="{% url 'users' %}">Users</a>
+            <a href="{% url 'settings' %}">Settings</a>
+            <a href="{% url 'admin_logout' %}" class="danger-link">Logout</a>
+        </nav>
+    </aside>
+    <section class="admin-content">
+        <section class="section-header glass-card">
+            <h2>{{ update.title }}</h2>
+            <p>{{ update.category|title }} • {{ update.published_at|date:'M d, Y H:i' }}</p>
+        </section>
+        <section class="glass-card content-block">
+            <p>{{ update.content }}</p>
+            <p class="meta">Department: {{ update.department.name|default:'All Departments' }}</p>
+        </section>
+    </section>
+</div>
+{% endblock %}

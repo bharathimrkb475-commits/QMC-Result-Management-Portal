@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+{% block title %}Result Card - Print{% endblock %}
+
+{% block content %}
+<style>
+    /* Print-specific layout */
+    @media print {
+        @page { size: A4; margin: 12mm; }
+        nav, footer, .nav-bar, .portal-footer, button, a.btn { display: none !important; }
+        .no-print { display: none !important; }
+        body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+</style>
+
+<section style="max-width: 900px; margin: 0 auto; padding: 40px;">
+    <!-- Printable Result Card -->
+    <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 40px; margin-bottom: 40px;">
+
+        <!-- Header -->
+        <div style="text-align: center; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 2px solid var(--card-border);">
+            <h1 style="margin: 0 0 8px 0;">QUEEN MARY'S COLLEGE</h1>
+            <p style="color: var(--text-secondary); margin: 0;">Result Card - Semester {{ student.semester.name }}</p>
+        </div>
+
+        <!-- Student Information -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--card-border);">
+            <div>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Student Name</p>
+                <p style="font-weight: 600; margin: 4px 0;">{{ student.full_name }}</p>
+            </div>
+            <div>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Registration Number</p>
+                <p style="font-weight: 600; margin: 4px 0;">{{ student.reg_no }}</p>
+            </div>
+            <div>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Department</p>
+                <p style="font-weight: 600; margin: 4px 0;">{{ student.department.name }}</p>
+            </div>
+            <div>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Semester</p>
+                <p style="font-weight: 600; margin: 4px 0;">{{ student.semester.name }}</p>
+            </div>
+        </div>
+
+        <!-- Marks Table -->
+        <div style="margin-bottom: 40px;">
+            <h3 style="margin-bottom: 16px;">Subject Marks</h3>
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="border-bottom: 2px solid var(--card-border);">
+                        <th style="padding: 12px; text-align: left; color: var(--text-secondary); font-weight: 600;">Code</th>
+                        <th style="padding: 12px; text-align: left; color: var(--text-secondary); font-weight: 600;">Subject</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary); font-weight: 600;">Credits</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary); font-weight: 600;">Internal</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary); font-weight: 600;">External</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary); font-weight: 600;">Total</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary); font-weight: 600;">Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for mark in marks %}
+                        <tr style="border-bottom: 1px solid var(--card-border);">
+                            <td style="padding: 12px;">{{ mark.subject.code }}</td>
+                            <td style="padding: 12px;">{{ mark.subject.name }}</td>
+                            <td style="padding: 12px; text-align: center;">{{ mark.subject.credits }}</td>
+                            <td style="padding: 12px; text-align: center;">{{ mark.internal_marks }}</td>
+                            <td style="padding: 12px; text-align: center;">{{ mark.external_marks }}</td>
+                            <td style="padding: 12px; text-align: center; font-weight: 600;">{{ mark.total }}</td>
+                            <td style="padding: 12px; text-align: center; background: var(--accent-primary); color: white; border-radius: 4px; font-weight: 600;">{{ mark.letter_grade }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Summary -->
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 40px; padding: 24px; background: var(--bg-secondary); border-radius: 8px;">
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">GPA</p>
+                <p style="font-size: 1.5rem; font-weight: 600; margin: 8px 0; color: var(--accent-primary);">{{ result.gpa }}</p>
+            </div>
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">CGPA</p>
+                <p style="font-size: 1.5rem; font-weight: 600; margin: 8px 0;">{{ result.cgpa }}</p>
+            </div>
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Classification</p>
+                <p style="font-size: 1.5rem; font-weight: 600; margin: 8px 0;">{{ result.classification }}</p>
+            </div>
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">College Rank</p>
+                <p style="font-size: 1.5rem; font-weight: 600; margin: 8px 0;">#{{ result.rank }}</p>
+            </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 40px; padding: 24px; background: var(--bg-secondary); border-radius: 8px;">
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Overall Result</p>
+                <p style="font-size: 1.5rem; font-weight: 600; margin: 8px 0;">{{ result.pass_status }}</p>
+            </div>
+        </div>
+
+        <!-- Signature Section -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; text-align: center; padding-top: 40px; border-top: 1px solid var(--card-border);">
+            <div>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0;">Registrar's Seal</p>
+            </div>
+            <div>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0;">Date: {{ "today"|date:"M d, Y" }}</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Print Button (hidden in print mode) -->
+    <div class="no-print" style="text-align: center;">
+        <button onclick="window.print()" class="btn btn-primary btn-lg">🖨️ Print Result Card</button>
+    </div>
+</section>
+
+{% endblock %}
+
+

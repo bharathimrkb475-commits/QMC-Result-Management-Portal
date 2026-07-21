@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title %}Student Login - Queen Mary's College{% endblock %}
+
+
+{% block content %}
+<style>
+    main {
+        min-height: calc(100vh - 160px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+<div style="width: 100%; max-width: 600px; padding: 40px; margin: 0 auto;">
+    <div class="login-card">
+        <h2 style="margin-bottom: 8px;">Student Portal</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 32px;">Enter your credentials to access your results</p>
+
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert alert-{% if message.tags %}{{ message.tags }}{% else %}error{% endif %}" style="margin-bottom: 24px;">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+
+        <form method="post" class="login-form">
+            {% csrf_token %}
+            <div class="form-field">
+                <label for="id_reg_no">Registration Number</label>
+                {{ form.reg_no }}
+            </div>
+            <div class="form-field">
+                <label for="id_dob">Date of Birth</label>
+                {{ form.dob }}
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Student Login</button>
+
+            <div style="text-align: center; margin-top: 16px;">
+                <a href="/admin" class="btn btn-secondary btn-block" style="display: inline-block; width: 100%;">Admin Login</a>
+            </div>
+
+
+        </form>
+
+
+        <div style="text-align: center; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--card-border);">
+            <a href="{% url 'report_issue' %}" style="color: var(--accent-primary); text-decoration: none; font-size: 0.9rem; margin-right: 16px;">Report an Issue</a>
+            <a href="{% url 'home' %}" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Back to Home</a>
+        </div>
+
+
+        </div>
+</div>
+{% endblock %}
+
+

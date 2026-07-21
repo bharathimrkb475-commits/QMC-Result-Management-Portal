@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Create Update | Admin Portal{% endblock %}
+{% block content %}
+<div class="admin-shell">
+    <aside class="admin-sidebar glass-card">
+        <h3>Admin Menu</h3>
+        <nav>
+            <a href="{% url 'admin_dashboard' %}">Dashboard</a>
+            <a href="{% url 'admin_students' %}">Students</a>
+            <a href="{% url 'marks_entry' %}">Marks Entry</a>
+            <a href="{% url 'results' %}">Results</a>
+            <a href="{% url 'publish_results' %}">Publish Results</a>
+            <a href="{% url 'reports' %}">Reports</a>
+            <a href="{% url 'admin_notifications' %}">Notifications</a>
+            <a href="{% url 'updates' %}">Updates</a>
+            <a href="{% url 'users' %}">Users</a>
+            <a href="{% url 'settings' %}">Settings</a>
+            <a href="{% url 'admin_logout' %}" class="danger-link">Logout</a>
+        </nav>
+    </aside>
+    <section class="admin-content">
+        <section class="section-header glass-card">
+            <h2>Create Daily Update</h2>
+            <p>Schedule departmental announcements, exam updates, circulars and event notices.</p>
+        </section>
+        <section class="form-panel glass-card">
+            <form method="post" class="form-grid">
+                {% csrf_token %}
+                {{ form.title.label_tag }}{{ form.title }}
+                {{ form.content.label_tag }}{{ form.content }}
+                {{ form.category.label_tag }}{{ form.category }}
+                {{ form.department.label_tag }}{{ form.department }}
+                {{ form.published_at.label_tag }}{{ form.published_at }}
+                <button class="btn primary-btn" type="submit">Save Update</button>
+            </form>
+        </section>
+    </section>
+</div>
+{% endblock %}

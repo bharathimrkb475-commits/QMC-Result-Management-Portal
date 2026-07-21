@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block title %}Results | Admin Portal{% endblock %}
+{% block content %}
+<div class="admin-shell">
+    <aside class="admin-sidebar glass-card">
+        <h3>Admin Menu</h3>
+        <nav>
+            <a href="{% url 'admin_dashboard' %}">Dashboard</a>
+            <a href="{% url 'admin_students' %}">Students</a>
+            <a href="{% url 'marks_entry' %}">Marks Entry</a>
+            <a href="{% url 'results' %}">Results</a>
+            <a href="{% url 'publish_results' %}">Publish Results</a>
+            <a href="{% url 'reports' %}">Reports</a>
+            <a href="{% url 'admin_notifications' %}">Notifications</a>
+            <a href="{% url 'updates' %}">Updates</a>
+            <a href="{% url 'users' %}">Users</a>
+            <a href="{% url 'settings' %}">Settings</a>
+            <a href="{% url 'admin_logout' %}" class="danger-link">Logout</a>
+        </nav>
+    </aside>
+    <section class="admin-content">
+        <section class="section-header glass-card">
+            <h2>Results Management</h2>
+            <p>Review published and draft results for students across the college.</p>
+        </section>
+        <section class="data-table glass-card">
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr><th>Student</th><th>Semester</th><th>GPA</th><th>CGPA</th><th>Classification</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        {% for result in results %}
+                            <tr>
+                                <td>{{ result.student.full_name }}</td>
+                                <td>{{ result.semester.name }}</td>
+                                <td>{{ result.gpa }}</td>
+                                <td>{{ result.cgpa }}</td>
+                                <td>{{ result.classification }}</td>
+                                <td>{{ result.published|yesno:'Published,Pending' }}</td>
+                            </tr>
+                        {% empty %}
+                            <tr><td colspan="6">No results available.</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </section>
+</div>
+{% endblock %}

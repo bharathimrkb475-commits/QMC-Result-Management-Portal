@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Queen Mary's College - Result Management Portal</title>
+    <link rel="stylesheet" href="{% static 'css/modern-dark.css' %}" />
+    <script defer src="{% static 'js/main.js' %}"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://queenmaryscollege.edu.in/assets/images/logonew.png" alt="QMC" class="nav-logo" />
+                <div class="nav-brand-text">
+                    <p class="college-name">Queen Mary's College</p>
+                    <p class="portal-tagline">Result Portal</p>
+                </div>
+            </div>
+            <div class="nav-center">
+                <a href="#home" class="active">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="nav-right">
+                <a href="{% url 'admin:index' %}" class="btn btn-sm btn-secondary">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-background">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMw2QiSs0wsOrpF5GZE9SaDVrzkqcoFnF2xQ&s" alt="Campus" />
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1>Welcome to Queen Mary's College</h1>
+                <p>Access your academic results, semester performance, rankings, and detailed analytics in one secure platform. Stay connected with college announcements and track your academic journey.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Departments</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Semesters</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="login-card">
+                    <h2>Student Login</h2>
+                    {% if messages %}
+                        <div style="margin-bottom: 16px;">
+                            {% for message in messages %}
+                                <div class="alert alert-{% if message.tags %}{{ message.tags }}{% else %}error{% endif %}">{{ message }}</div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                    <form method="post" class="login-form">
+                        {% csrf_token %}
+                        <div class="form-field">
+                            <label for="id_reg_no">Registration Number</label>
+                            {{ form.reg_no }}
+                        </div>
+                        <div class="form-field">
+                            <label for="id_dob">Date of Birth</label>
+                            {{ form.dob }}
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">Login Now</button>
+                        <a href="{% url 'forgot_password' %}" style="display: block; text-align: center; color: var(--text-secondary); text-decoration: none; margin-top: 12px; font-size: 0.9rem;">Forgot Details?</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" style="max-width: 1600px; margin: 0 auto; padding: 80px 40px;">
+        <h2 style="font-size: 2rem; text-align: center; margin-bottom: 60px;">Portal Features</h2>
+        <div class="grid-4">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 16px;">📊</div>
+                <h3 class="card-title">View Results</h3>
+                <p style="color: var(--text-secondary);">Check your semester results, GPA, CGPA, and grade breakdowns instantly</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 16px;">🏆</div>
+                <h3 class="card-title">Rankings</h3>
+                <p style="color: var(--text-secondary);">See your college and department rankings compared to peers</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 16px;">📄</div>
+                <h3 class="card-title">Download PDF</h3>
+                <p style="color: var(--text-secondary);">Export result cards and transcripts as professional PDFs</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 16px;">🔔</div>
+                <h3 class="card-title">Notifications</h3>
+                <p style="color: var(--text-secondary);">Stay updated with college announcements and updates</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="about" style="background: var(--bg-secondary); padding: 60px 40px;">
+        <div style="max-width: 1600px; margin: 0 auto;">
+            <h2 style="font-size: 2rem; text-align: center; margin-bottom: 60px;">Portal Statistics</h2>
+            <div class="grid-3">
+                <div class="stat-card">
+                    <div class="stat-card-label">Total Students</div>
+                    <div class="stat-card-value">520</div>
+                    <div class="stat-card-change positive">↑ 12% from last semester</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-label">Results Published</div>
+                    <div class="stat-card-value">100%</div>
+                    <div class="stat-card-change positive">All semesters updated</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-label">Active Departments</div>
+                    <div class="stat-card-value">22</div>
+                    <div class="stat-card-change">Across 6 campuses</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="portal-footer">
+        <p>&copy; 2024 Queen Mary's College, Chennai | Result Management Portal</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}Portal Settings - Admin{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Portal Settings</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Configure system behavior and deployment options</p>
+    </div>
+
+    <!-- System Information -->
+    <div class="grid-2" style="margin-bottom: 40px;">
+        <div class="card">
+            <h3 style="margin-bottom: 12px;">⚙️ System Status</h3>
+            <p style="color: var(--text-secondary); margin: 8px 0;">The QMC Portal is ready for production deployment.</p>
+            <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--card-border);">
+                <span style="display: inline-block; background: var(--success-bg); color: var(--success-color); padding: 4px 12px; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">
+                    ✓ Operational
+                </span>
+            </div>
+        </div>
+        <div class="card">
+            <h3 style="margin-bottom: 12px;">🌐 Deployment</h3>
+            <p style="color: var(--text-secondary); margin: 8px 0;">Render-ready configuration with Procfile and runtime.txt included.</p>
+            <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--card-border);">
+                <a href="#" style="color: var(--accent-primary); text-decoration: none; font-size: 0.9rem;">View Configuration →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Configuration Settings -->
+    <div class="card">
+        <h3 style="margin-bottom: 24px;">🔧 Configuration Options</h3>
+        <div style="display: grid; gap: 16px;">
+            <div style="padding: 16px; background: var(--bg-secondary); border-radius: 12px;">
+                <p style="margin: 0; font-weight: 600;">Database</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 4px 0;">PostgreSQL or SQLite3 configured</p>
+            </div>
+            <div style="padding: 16px; background: var(--bg-secondary); border-radius: 12px;">
+                <p style="margin: 0; font-weight: 600;">Email Notifications</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 4px 0;">Configure email settings for result notifications</p>
+            </div>
+            <div style="padding: 16px; background: var(--bg-secondary); border-radius: 12px;">
+                <p style="margin: 0; font-weight: 600;">Static Files</p>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 4px 0;">WhiteNoise configured for production serving</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div style="margin-top: 40px; padding: 24px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px;">
+        <h3 style="margin-bottom: 16px;">Quick Actions</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;">
+            <button class="btn btn-secondary btn-sm" style="text-align: center;">🔄 Refresh Cache</button>
+            <button class="btn btn-secondary btn-sm" style="text-align: center;">📊 View Logs</button>
+            <button class="btn btn-secondary btn-sm" style="text-align: center;">⚡ Performance</button>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

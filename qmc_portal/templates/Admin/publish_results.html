@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% block title %}Publish Results - Admin Portal{% endblock %}
+
+{% block content %}
+<section style="max-width: 1600px; margin: 0 auto; padding: 40px;">
+    <!-- Header -->
+    <div style="margin-bottom: 40px;">
+        <h1>Publish Results</h1>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Make semester results available to students</p>
+    </div>
+
+    <!-- Pending Results Table -->
+    <form method="post">
+        {% csrf_token %}
+        <div class="card" style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="border-bottom: 2px solid var(--card-border);">
+                        <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Student</th>
+                        <th style="padding: 12px; text-align: left; color: var(--text-secondary);">Semester</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary);">GPA</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary);">CGPA</th>
+                        <th style="padding: 12px; text-align: center; color: var(--text-secondary);">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for result in pending %}
+                        <tr style="border-bottom: 1px solid var(--card-border); transition: background 0.2s ease;" 
+                            onmouseover="this.style.background='var(--bg-secondary)'" 
+                            onmouseout="this.style.background='transparent'">
+                            <td style="padding: 12px;">{{ result.student.full_name }}</td>
+                            <td style="padding: 12px;">{{ result.semester.name }}</td>
+                            <td style="padding: 12px; text-align: center; font-weight: 600;">{{ result.gpa }}</td>
+                            <td style="padding: 12px; text-align: center; font-weight: 600;">{{ result.cgpa }}</td>
+                            <td style="padding: 12px; text-align: center;">
+                                <button class="btn btn-primary btn-sm" type="submit" name="result_id" value="{{ result.id }}">✅ Publish</button>
+                            </td>
+                        </tr>
+                    {% empty %}
+                        <tr>
+                            <td colspan="5" style="padding: 40px; text-align: center; color: var(--text-secondary);">
+                                No pending results ready for publication
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </form>
+
+    <!-- Statistics -->
+    <div class="grid-3" style="margin-top: 40px;">
+        <div class="stat-card">
+            <div class="stat-card-label">Pending</div>
+            <div class="stat-card-value">{{ pending|length }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Published</div>
+            <div class="stat-card-value" style="color: var(--success-color);">{{ published|length }}</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-card-label">Total</div>
+            <div class="stat-card-value">{{ pending|length|add:published|length }}</div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

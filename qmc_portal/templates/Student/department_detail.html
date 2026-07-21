@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}{{ department.name }} | QMC Portal{% endblock %}
+{% block content %}
+<div class="dashboard-shell">
+    <section class="section-header glass-card">
+        <h2>{{ department.name }}</h2>
+        <p>{{ department.description|default:'Department overview and subject list.' }}</p>
+        <a href="{% url 'departments' %}" class="link-button">Back to departments</a>
+    </section>
+    <section class="data-table glass-card">
+        <h3>Subject List</h3>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr><th>Code</th><th>Subject</th><th>Semester</th><th>Credits</th></tr>
+                </thead>
+                <tbody>
+                    {% for subject in subjects %}
+                        <tr>
+                            <td>{{ subject.code }}</td>
+                            <td>{{ subject.name }}</td>
+                            <td>{{ subject.semester.name }}</td>
+                            <td>{{ subject.credits }}</td>
+                        </tr>
+                    {% empty %}
+                        <tr><td colspan="4">No subjects assigned yet.</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+{% endblock %}
